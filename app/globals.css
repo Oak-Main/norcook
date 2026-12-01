@@ -173,5 +173,21 @@
 .chef-note{border:1px dashed var(--border);border-radius:8px;padding:10px 12px;font-size:14.5px}
 [data-block="troubleshooting"] table{width:100%;border-collapse:collapse;font-size:14.5px}
 [data-block="troubleshooting"] th,[data-block="troubleshooting"] td{border:1px solid var(--border);padding:6px 8px;text-align:left;vertical-align:top}
-@media print{[data-block="jump-bar"]{display:none}}
+@media print{
+  @page{margin:16mm}
+  /* The recipe on white paper, nothing else. Before this block only the jump-bar was
+     hidden, so the fixed consent sheet repeated over every printed page, the masthead,
+     nav and footer came along, and a dark-mode visitor got light ink on white paper. */
+  html{color-scheme:light !important;background:#fff !important}
+  body{background:#fff !important;color:#000 !important}
+  body *{color:inherit !important;background:transparent !important;box-shadow:none !important;text-shadow:none !important}
+  a{color:#000 !important;text-decoration:none}
+  header,footer,nav,[role="dialog"],[role="alertdialog"],.skip-link,[data-block="jump-bar"],button,form,video,iframe{display:none !important}
+  main{max-width:none !important;padding:0 !important}
+  .rpc-container{max-width:none;padding:0}
+  aside{position:static !important}
+  [data-block],.rpc-card,[data-block="step"],li{break-inside:avoid}
+  h1,h2,h3{break-after:avoid}
+  img{max-width:100% !important;height:auto !important}
+}
 
