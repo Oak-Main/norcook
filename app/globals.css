@@ -175,3 +175,19 @@
 [data-block="troubleshooting"] th,[data-block="troubleshooting"] td{border:1px solid var(--border);padding:6px 8px;text-align:left;vertical-align:top}
 @media print{[data-block="jump-bar"]{display:none}}
 
+/* Shopping list (/shopping-list): the printed sheet is what is left to buy, with
+   a box to tick by each line — no header, footer, actions, or lines already in
+   the cart. Scoped by the page wrapper, so no other page's print output changes.
+   The box is drawn rather than native because browsers print native checkboxes
+   inconsistently. */
+@media print{
+[data-shopping-page] :is(header,footer),
+[data-shopping-page] [data-shopping-print="hide"],
+[data-shopping-page] [data-in-cart]{display:none!important}
+[data-shopping-page] section.mx-auto{min-height:0;padding:0 0 1rem}
+[data-shopping-list] li{break-inside:avoid}
+[data-shopping-list] label{padding:2px 0}
+[data-shopping-list] input[type=checkbox]{appearance:none;-webkit-appearance:none;width:13px;height:13px;margin:4px 0 0;border:1.5px solid #000;border-radius:2px}
+[data-shopping-list] a{color:inherit;text-decoration:none}
+}
+

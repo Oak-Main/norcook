@@ -8,6 +8,7 @@ import {
   Clock,
   Flame,
   Lightbulb,
+  ShoppingBasket,
 } from 'lucide-react'
 import { RECIPES, getRecipe, getRegion } from '@/lib/recipes'
 import { getRecipeSafety } from '@/lib/recipe-safety'
@@ -308,7 +309,16 @@ export default async function RecipePage({
                 <ChefHat aria-hidden="true" className="size-5 text-primary" />
                 Ingredients
               </h2>
-              <ul className="mt-5 flex flex-col gap-3">
+              {/* After reading a recipe, the next step is the shop: this list,
+                  tickable, and combined with whatever else is saved. */}
+              <Link
+                href={`/shopping-list?r=${recipe.slug}`}
+                className="mt-3 inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-primary underline-offset-4 hover:underline"
+              >
+                <ShoppingBasket aria-hidden="true" className="size-4" />
+                Take this list shopping
+              </Link>
+              <ul className="mt-3 flex flex-col gap-3">
                 {recipe.ingredients?.map((ing) => {
                   const nutrition = recipe.ingredientNutrition?.[ing]
                   return (

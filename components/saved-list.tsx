@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { useRef, useState, useSyncExternalStore } from 'react'
-import { Bookmark, Download, Smartphone, Trash2 } from 'lucide-react'
+import { Bookmark, Download, ShoppingBasket, Smartphone, Trash2 } from 'lucide-react'
 import { RECIPES } from '@/lib/recipes'
 import {
   clearAll,
@@ -75,6 +75,14 @@ export function SavedList() {
 
         {hydrated && saved.length > 0 && (
           <div className="mt-5 flex flex-wrap items-center gap-3">
+            {/* The next step after saving: everything on this page, as one list. */}
+            <Link
+              href="/shopping-list"
+              className="inline-flex items-center gap-2 rounded-full bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground transition-transform hover:scale-[1.02]"
+            >
+              <ShoppingBasket aria-hidden="true" className="size-4" />
+              Shopping list{saved.length === 1 ? ' for this recipe' : ` for these ${saved.length} recipes`}
+            </Link>
             <button
               type="button"
               onClick={exportSaved}

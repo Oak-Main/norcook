@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
-import { Bookmark, Menu, Search, X } from 'lucide-react'
+import { Bookmark, Menu, Search, ShoppingBasket, X } from 'lucide-react'
 import { REGIONS } from '@/lib/recipe-taxonomy'
 import { ThemeToggle } from '@/components/theme-toggle'
 
@@ -74,6 +74,13 @@ export function SiteHeader() {
           >
             <Bookmark aria-hidden="true" className="size-4" />
           </Link>
+          <Link
+            href="/shopping-list"
+            aria-label="Shopping list"
+            className="hidden size-9 items-center justify-center rounded-full border border-border bg-card text-foreground transition-colors hover:bg-secondary sm:inline-flex"
+          >
+            <ShoppingBasket aria-hidden="true" className="size-4" />
+          </Link>
           <ThemeToggle />
           <button
             type="button"
@@ -140,6 +147,14 @@ export function SiteHeader() {
             >
               <Bookmark aria-hidden="true" className="size-4" />
               Saved recipes
+            </Link>
+            <Link
+              href="/shopping-list"
+              onClick={() => setOpen(false)}
+              className="flex items-center gap-2 py-3 text-sm font-medium text-foreground/90"
+            >
+              <ShoppingBasket aria-hidden="true" className="size-4" />
+              Shopping list
             </Link>
           </nav>
         </div>
