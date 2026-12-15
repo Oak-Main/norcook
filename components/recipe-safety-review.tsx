@@ -3,7 +3,8 @@ import type { RecipeSafety } from '@/lib/recipe-safety'
 
 export function RecipeSafetyReview({ safety }: { safety: RecipeSafety }) {
   return (
-    <section
+    <div
+      role="region"
       aria-labelledby="food-safety-heading"
       className="mx-auto max-w-4xl px-4 py-4 sm:px-6"
     >
@@ -94,6 +95,6 @@ export function RecipeSafetyReview({ safety }: { safety: RecipeSafety }) {
           </ul>
         </div>
       </div>
-    </section>
+    </div>
   )
 }

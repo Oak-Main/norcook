@@ -1,5 +1,31 @@
+import { readFileSync } from 'node:fs'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
+
 const isDevelopment = process.env.NODE_ENV === 'development'
 const canonicalOrigin = 'https://www.norcook.app'
+const repoRoot = path.dirname(fileURLToPath(import.meta.url))
+const aeoConfig = JSON.parse(readFileSync(path.join(repoRoot, 'aeo.config.json'), 'utf8'))
+
+const AEO_MIRROR_ROUTES = (aeoConfig.pages ?? []).map((page) => ({
+  source: page.path,
+  md: page.path === '/' ? '/index.md' : `${page.path}.md`,
+}))
+
+/**
+ * Case-insensitive Accept header matcher for text/markdown that respects
+ * quality-factor rejection (`text/markdown;q=0` or `text/markdown; q=0.0`) so
+ * `Accept: text/html, text/markdown;q=0` and standard browser requests always
+ * receive HTML. Character classes ensure identical parsing across Node.js
+ * RegExp and Vercel Edge routers without inline `(?i)` flag syntax errors.
+ */
+const MARKDOWN_ACCEPT_REGEX =
+  '.*[tT][eE][xX][tT]/[mM][aA][rR][kK][dD][oO][wW][nN](?!\\s*;\\s*[qQ]=0(?:\\.0+)?(?:\\s|,|$)).*'
+
+const markdownHeaders = [
+  { key: 'Content-Type', value: 'text/markdown; charset=utf-8' },
+  { key: 'X-Robots-Tag', value: 'noindex' },
+]
 
 /*
  * Compatibility exception, kept deliberately narrow:
@@ -74,6 +100,15 @@ const nextConfig = {
     deviceSizes: [360, 640, 768, 1024, 1280, 1536, 1920],
     imageSizes: [96, 160, 240, 320, 480],
   },
+  async rewrites() {
+    return {
+      beforeFiles: AEO_MIRROR_ROUTES.map(({ source, md }) => ({
+        source,
+        has: [{ type: 'header', key: 'accept', value: MARKDOWN_ACCEPT_REGEX }],
+        destination: md,
+      })),
+    }
+  },
   async headers() {
     return [
       // This includes rendered pages, 404s, manifest.webmanifest, and public
@@ -100,6 +135,31 @@ const nextConfig = {
           ...securityHeaders,
           { key: 'Cache-Control', value: 'no-cache' },
         ],
+      },
+      // Advertise alternate Markdown mirrors and Accept negotiation strictly on
+      // published indexable routes (never /saved or /api).
+      ...AEO_MIRROR_ROUTES.map(({ source, md }) => ({
+        source,
+        headers: [
+          {
+            key: 'Link',
+            value: `<${canonicalOrigin}${md}>; rel="alternate"; type="text/markdown"`,
+          },
+          { key: 'Vary', value: 'Accept' },
+        ],
+      })),
+      ...AEO_MIRROR_ROUTES.map(({ source }) => ({
+        source,
+        has: [{ type: 'header', key: 'accept', value: MARKDOWN_ACCEPT_REGEX }],
+        headers: markdownHeaders,
+      })),
+      {
+        source: '/:path*.md',
+        headers: markdownHeaders,
+      },
+      {
+        source: '/llms.txt',
+        headers: markdownHeaders,
       },
     ]
   },

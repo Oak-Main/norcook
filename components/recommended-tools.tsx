@@ -20,7 +20,8 @@ export function RecommendedTools({ tools }: { tools: Tool[] }) {
   )
 
   return (
-    <section
+    <div
+      role="region"
       aria-label="Recommended tools"
       className="rounded-xl border border-border bg-card p-6"
     >
@@ -73,7 +74,7 @@ export function RecommendedTools({ tools }: { tools: Tool[] }) {
           'Product suggestions are editorial references only; no purchase or affiliate links are currently configured.'
         )}
       </p>
-    </section>
+    </div>
   )
 }
 

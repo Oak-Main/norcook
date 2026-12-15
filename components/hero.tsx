@@ -1,27 +1,92 @@
 'use client'
 
 import { ImageOpsImage } from '@/components/imageops-visual'
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { TOTAL_RECIPES } from '@/lib/recipe-taxonomy'
+import { SITE_URL } from '@/lib/site'
+import type { WebMCPSubmitEvent } from '@/types/webmcp'
+
+async function searchNorcookCatalog(normalizedQuery: string) {
+  const { RECIPES } = await import('@/lib/recipes')
+  const lower = normalizedQuery.toLocaleLowerCase()
+  const matches = RECIPES.filter((recipe) => {
+    if (!lower) return true
+    const haystack = [
+      recipe.name,
+      recipe.description,
+      recipe.region,
+      ...recipe.mainIngredients,
+    ]
+      .join(' ')
+      .toLocaleLowerCase()
+    return haystack.includes(lower)
+  })
+
+  return {
+    site: 'Norcook',
+    origin: SITE_URL,
+    tool: 'search_norcook_norwegian_recipes',
+    query: normalizedQuery,
+    totalCatalogRecipes: RECIPES.length,
+    matchCount: matches.length,
+    markdownMirrorUrl: `${SITE_URL}/index.md`,
+    matches: matches.slice(0, 20).map((recipe) => ({
+      slug: recipe.slug,
+      name: recipe.name,
+      region: recipe.region,
+      cookingTime: recipe.cookingTime,
+      difficulty: recipe.difficulty,
+      url: `${SITE_URL}/recipes/${recipe.slug}`,
+      markdownUrl: `${SITE_URL}/recipes/${recipe.slug}.md`,
+    })),
+  }
+}
 
 export function Hero() {
   const [query, setQuery] = useState('')
+  const formRef = useRef<HTMLFormElement>(null)
+  const latestQueryRef = useRef(query)
 
-  function submitSearch(event: React.FormEvent<HTMLFormElement>) {
-    event.preventDefault()
-    const normalizedQuery = query.trim()
-    const url = new URL(window.location.href)
-    if (normalizedQuery) url.searchParams.set('q', normalizedQuery)
-    else url.searchParams.delete('q')
-    url.hash = 'recipes'
-    window.history.pushState({}, '', url)
-    window.dispatchEvent(
-      new CustomEvent('norcook:search', {
-        detail: { query: normalizedQuery },
-      }),
-    )
-    document.getElementById('recipes')?.scrollIntoView({ behavior: 'smooth' })
-  }
+  useEffect(() => {
+    latestQueryRef.current = query
+  }, [query])
+
+  useEffect(() => {
+    const form = formRef.current
+    if (!form) return
+
+    function handleNativeSubmit(rawEvent: SubmitEvent) {
+      const event = rawEvent as WebMCPSubmitEvent
+      event.preventDefault()
+
+      const formData = new FormData(form!)
+      const rawInput = formData.get('q')
+      const normalizedQuery =
+        typeof rawInput === 'string'
+          ? rawInput.trim().slice(0, 80)
+          : latestQueryRef.current.trim().slice(0, 80)
+
+      setQuery(normalizedQuery)
+      const url = new URL(window.location.href)
+      if (normalizedQuery) url.searchParams.set('q', normalizedQuery)
+      else url.searchParams.delete('q')
+      url.hash = 'recipes'
+      window.history.pushState({}, '', url)
+      window.dispatchEvent(
+        new CustomEvent('norcook:search', {
+          detail: { query: normalizedQuery },
+        }),
+      )
+      document.getElementById('recipes')?.scrollIntoView({ behavior: 'smooth' })
+
+      if (event.agentInvoked && typeof event.respondWith === 'function') {
+        event.respondWith(searchNorcookCatalog(normalizedQuery))
+      }
+    }
+
+    form.addEventListener('submit', handleNativeSubmit)
+    return () => form.removeEventListener('submit', handleNativeSubmit)
+  }, [])
 
   return (
     <section className="relative -mt-16 flex min-h-[92vh] items-center justify-center overflow-hidden">
@@ -48,11 +113,15 @@ export function Hero() {
           curated atlas of recipes, history and the people who keep them alive.
         </p>
 
-        {/* Frosted-glass search bar */}
+        {/* Frosted-glass search bar (non-PII browser-local WebMCP tool, no toolautosubmit) */}
         <form
-          onSubmit={submitSearch}
-          className="mt-10 flex w-full max-w-xl items-center gap-2 rounded-full border border-white/25 bg-white/10 p-2 pl-5 backdrop-blur-xl transition-shadow focus-within:ring-2 focus-within:ring-white/40"
+          ref={formRef}
+          action="/"
+          method="get"
           role="search"
+          toolname="search_norcook_norwegian_recipes"
+          tooldescription="Search Norcook's 77 published Norwegian regional recipes by dish name, region, or ingredient using browser-local filtering with zero personal data collection."
+          className="mt-10 flex w-full max-w-xl items-center gap-2 rounded-full border border-white/25 bg-white/10 p-2 pl-5 backdrop-blur-xl transition-shadow focus-within:ring-2 focus-within:ring-white/40"
         >
           <svg
             aria-hidden="true"
@@ -69,10 +138,12 @@ export function Hero() {
           </svg>
           <input
             type="search"
+            name="q"
             value={query}
             onChange={(event) => setQuery(event.target.value)}
             placeholder="Search fjord seafood, cured meats, cardamom bakes…"
             aria-label="Search recipes"
+            toolparamdescription="Norwegian dish name, region, or ingredient keyword (for example: gravlaks, bidos, skrei, cardamom, or lefse; max 80 characters)."
             className="w-full bg-transparent text-sm text-white placeholder:text-white/60 focus:outline-none"
           />
           <button

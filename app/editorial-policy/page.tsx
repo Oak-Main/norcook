@@ -2,6 +2,14 @@ import type { Metadata } from 'next'
 import { LegalPage, LegalSection } from '@/components/legal-page'
 import { ImageOpsFigure } from '@/components/imageops-visual'
 import {
+  AeoKeyFactsAside,
+  NorwegianCulinaryTraditionsSection,
+  WhenToUseNorcookSection,
+} from '@/components/aeo-sections'
+import { AEO_LAST_UPDATED, NORCOOK_PUBLISHER } from '@/lib/aeo-data'
+import { TOTAL_RECIPES } from '@/lib/recipe-taxonomy'
+import { absoluteUrl } from '@/lib/site'
+import {
   businessIdentity,
   hasCompleteFoodSafetyReview,
   legalOperator,
@@ -19,26 +27,57 @@ export default function EditorialPolicyPage() {
     qualifiedFoodSafetyReviews.flatMap((review) => review.recipeSlugs),
   ).size
 
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Organization',
+        '@id': absoluteUrl('/#organization'),
+        name: NORCOOK_PUBLISHER.legalName,
+        url: absoluteUrl('/'),
+      },
+      {
+        '@type': 'WebPage',
+        '@id': absoluteUrl('/editorial-policy#webpage'),
+        url: absoluteUrl('/editorial-policy'),
+        name: 'Editorial and Food-Safety Policy — Norcook',
+        description:
+          'Norcook sourcing, correction, and food-safety review standards for its 77-recipe Norwegian archive.',
+        dateModified: AEO_LAST_UPDATED,
+        inLanguage: 'en',
+        publisher: { '@id': absoluteUrl('/#organization') },
+      },
+    ],
+  }
+
   return (
     <LegalPage
+      articleId="norcook-editorial-and-food-safety-policy"
       eyebrow="Editorial standards"
       title="Evidence belongs beside the recipe"
       intro="Norcook separates cultural storytelling from food-safety evidence. Sensitive methods receive visible safeguards, source links, and an honest review status."
+      lastUpdated={AEO_LAST_UPDATED}
+      bluf={`Norcook (www.norcook.app) is a ${TOTAL_RECIPES}-recipe Norwegian culinary archive operated by ${NORCOOK_PUBLISHER.legalName}. This policy sets out Norcook’s fail-closed governance posture, safety-sensitive seafood and curing callouts referencing USDA FSIS and FDA Food Code § 3-402.11, audited USDA FoodData Central ingredient lookups, and prohibition on fabricated ratings or invented author bylines.`}
+      keyFacts={<AeoKeyFactsAside />}
+      jsonLd={jsonLd}
     >
-      <LegalSection title="Current product posture">
+      <LegalSection id="current-product-posture" title="Current product posture">
         <p>
-          Norcook currently operates as an editorial recipe archive. Newsletter
-          acquisition, advertising, affiliate commerce, and behavioural analytics
-          are dormant until their owners, evidence, and legal basis are confirmed.
+          Norcook (www.norcook.app) currently operates strictly as a non-commercial editorial
+          recipe archive covering {TOTAL_RECIPES} Norwegian regional and seasonal dishes.
+          Newsletter acquisition, advertising, affiliate commerce, and behavioural analytics
+          remain dormant by default until their accountable owners, evidence records, and legal
+          basis are confirmed and published.
         </p>
       </LegalSection>
 
-      <LegalSection title="Safety-sensitive recipes">
+      <LegalSection id="safety-sensitive-recipes" title="Safety-sensitive recipes">
         <p>
           Raw cured fish, cold-smoked fish, fermented fish, home curing, ready-to-eat
           cured meat, and refrigerated fish pickles are flagged in structured
-          content. Their page-level callouts link to public-health authorities and
-          name the review status and date.
+          content across Norcook’s six safety-sensitive entries, and their page-level callouts
+          link directly to public-health authorities while stating the exact review status and
+          safeguard recording date.
         </p>
         <p>
           On July 21, 2026, the unsafe home fenalår procedure was replaced with a
@@ -48,7 +87,7 @@ export default function EditorialPolicyPage() {
       </LegalSection>
 
       <ImageOpsFigure id="culture" />
-      <LegalSection title="Page provenance">
+      <LegalSection id="page-provenance" title="Page provenance">
         <p>
           Every recipe carries an evidence block: who stands behind the page,
           when its content was last checked, the sources that back it, and any
@@ -71,7 +110,7 @@ export default function EditorialPolicyPage() {
         </p>
       </LegalSection>
 
-      <LegalSection title="Review ownership">
+      <LegalSection id="review-ownership" title="Review ownership">
         {hasCompleteFoodSafetyReview ? (
           <p>
             The published review register covers all safety-sensitive recipes
@@ -92,13 +131,15 @@ export default function EditorialPolicyPage() {
         )}
       </LegalSection>
 
-      <LegalSection title="Accountability and publication gate">
+      <LegalSection id="accountability-and-publication-gate" title="Accountability and publication gate">
         <p>
           {legalOperator ? (
             <>
               The published legal operator is {legalOperator.legalName}. An
               individual byline is still used only when a real author’s role and
-              accountability can be stated accurately.
+              accountability can be stated accurately, and no unverified persona
+              or crowd rating is introduced across Norcook’s regional guides or
+              individual recipes.
             </>
           ) : businessIdentity ? (
             <>
@@ -112,21 +153,23 @@ export default function EditorialPolicyPage() {
             <>
               No legal operator is published. The site therefore names neither an
               individual author nor an accountable safety reviewer, and it remains
-              an editorial archive rather than a commercially launched service.
+              an editorial archive rather than a commercially launched service,
+              keeping newsletter capture and optional analytics disabled by default.
             </>
           )}
         </p>
       </LegalSection>
 
-      <LegalSection title="Unsupported social proof">
+      <LegalSection id="unsupported-social-proof" title="Unsupported social proof">
         <p>
-          The archive no longer contains or displays hard-coded recipe ratings,
-          review counts, or the 40,000-reader claim. Those claims may return only
-          when a production system of record and calculation method are documented.
+          The Norcook archive no longer contains or displays hard-coded recipe star ratings,
+          fabricated review counts, guessed per-serving nutrition totals, or the former
+          40,000-reader claim. Those claims may return only when a production system of record,
+          verified data source, and transparent calculation method are documented publicly.
         </p>
       </LegalSection>
 
-      <LegalSection title="Corrections">
+      <LegalSection id="corrections" title="Corrections">
         <p>
           Corrections should update both the recipe and its evidence panel, add a
           dated note when the safety meaning changes, and pass the same lint,
@@ -134,6 +177,9 @@ export default function EditorialPolicyPage() {
           performance gates as code changes.
         </p>
       </LegalSection>
+
+      <NorwegianCulinaryTraditionsSection containerClassName="pt-2" />
+      <WhenToUseNorcookSection containerClassName="pt-2" />
     </LegalPage>
   )
 }

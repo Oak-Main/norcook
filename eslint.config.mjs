@@ -8,6 +8,8 @@ export default defineConfig([
   globalIgnores([
     '.next/**',
     'coverage/**',
+    'dist/**',
+    'dist-aeo/**',
     'playwright-report/**',
     'test-results/**',
   ]),

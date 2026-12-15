@@ -1,0 +1,26 @@
+# Norcook
+
+> Norwegian culinary archive of 77 regional and seasonal recipes across five regions, operated by Oak and Main Developers LLC with USDA FSIS, FDA Food Code, and USDA FDC benchmarks.
+
+## Canonical Markdown Mirrors
+
+- [The Cultural Guide to Norway Through Food](https://www.norcook.app/index.md)
+- [Evidence belongs beside the recipe](https://www.norcook.app/editorial-policy.md)
+- [Cooking to the calendar of eight seasons](https://www.norcook.app/regions/sapmi.md)
+- [Salt, Wind and Deep Water: Cooking the Western Fjords](https://www.norcook.app/regions/vestlandet.md)
+- [Sørlandet: The Coast That Eats Outdoors](https://www.norcook.app/regions/sorlandet.md)
+- [The Larder East of the Mountains](https://www.norcook.app/regions/ostlandet.md)
+- [The bakes that travelled](https://www.norcook.app/regions/modern-viral.md)
+- [Julemat: the table Norway keeps](https://www.norcook.app/seasons/jul.md)
+- [Høst: the weeks that fill the winter larder](https://www.norcook.app/seasons/host.md)
+- [Skillingsboller](https://www.norcook.app/recipes/skillingsboller.md)
+- [Gravlaks](https://www.norcook.app/recipes/gravlaks.md)
+- [Bergensk Fiskesuppe](https://www.norcook.app/recipes/fiskesuppe.md)
+- [Bidos](https://www.norcook.app/recipes/bidos.md)
+- [Finnbiff](https://www.norcook.app/recipes/finnbiff.md)
+- [Multekrem](https://www.norcook.app/recipes/multekrem.md)
+- [Pinnekjøtt](https://www.norcook.app/recipes/pinnekjott.md)
+- [Fårikål](https://www.norcook.app/recipes/farikal.md)
+- [Kanelsnurrer](https://www.norcook.app/recipes/kanelsnurrer.md)
+
+All 77 published Norcook Norwegian recipe Markdown mirrors are available at https://www.norcook.app/recipes/<slug>.md and indexed in https://www.norcook.app/sitemap.xml.

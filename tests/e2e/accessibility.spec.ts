@@ -82,7 +82,7 @@ for (const theme of ['light', 'dark'] as const) {
         () => new Promise<void>((resolve) => window.requestAnimationFrame(() => resolve())),
       )
 
-      const header = page.locator('header')
+      const header = page.getByRole('banner')
       await expect(header).toBeVisible()
       const background = await header.evaluate(
         (element) => getComputedStyle(element).backgroundColor,
