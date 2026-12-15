@@ -85,6 +85,12 @@ export function renderPilotArticle(): string {
   if (!body.includes(CARD_ANCHOR))
     throw new Error('pilot packet drift: recipe card anchor missing')
   body = body.replace(CARD_ANCHOR, packetVisualMarkup() + VIDEO + CARD_ANCHOR)
+  // Render pilot skeleton inside a <div> wrapper so the page's CITABLE
+  // <article id="recipe-kanelsnurrer"> remains the canonical semantic article
+  // landmark while preserving every .rpc-* class and data-block contract.
+  body = body
+    .replace(/^<article\b/, '<div')
+    .replace(/<\/article>\s*$/, '</div>')
   // Recipe JSON-LD from the packet, after the article per site convention.
   const ld = `<script type="application/ld+json">${JSON.stringify(pilotJsonld()).replace(/</g, '\\u003c')}</script>`
   return body + ld

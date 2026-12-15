@@ -16,3 +16,6 @@ test-results/
 screenshots/
 .lighthouseci/
 .lighthouse-runner-profiles/
+dist/
+dist-aeo/
+dist/_aeo_kv/

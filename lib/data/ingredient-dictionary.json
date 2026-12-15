@@ -1,7 +1,7 @@
 {
   "bundle": "ingredient-dictionary",
   "source": "USDA FoodData Central (foods/search)",
-  "fetchedAt": "2026-09-11T09:55:34.372Z",
+  "fetchedAt": "2026-09-11T20:06:54.469Z",
   "note": "Subset of the TrueAPI portfolio ingredient dictionary for norcook (entries tagged in sites[]). Refresh: DICTIONARY_PATH=<updated bundle> node scripts/build-nutrition.mjs",
   "entries": {
     "alderwood": {
@@ -18,23 +18,8 @@
         "norcook",
         "skillet"
       ],
-      "fdcId": 2707533,
-      "name": "Almond butter",
-      "dataType": "Survey (FNDDS)",
-      "confidence": 0.9,
-      "per100g": {
-        "protein_g": 20.67,
-        "fat_g": 52.72,
-        "carbs_g": 21.11,
-        "kcal": 641,
-        "sugar_g": 4.4,
-        "fiber_g": 9.6,
-        "calcium_mg": 263,
-        "iron_mg": 4.08,
-        "potassium_mg": 741,
-        "sodium_mg": 232
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "almond potatoes": {
       "display": "Almond potatoes",
@@ -172,23 +157,8 @@
         "the-neon-griddle",
         "virality-food-app"
       ],
-      "fdcId": 2427024,
-      "name": "BAKING POWDER",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 0,
-        "fat_g": 0,
-        "carbs_g": 0,
-        "kcal": 0,
-        "sugar_g": 0,
-        "fiber_g": 0,
-        "calcium_mg": 0,
-        "iron_mg": 0,
-        "potassium_mg": 0,
-        "sodium_mg": 10800
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "bark removed": {
       "display": "bark removed",
@@ -204,23 +174,8 @@
         "norcook",
         "skillet"
       ],
-      "fdcId": 2708361,
-      "name": "Barley",
-      "dataType": "Survey (FNDDS)",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 2.2,
-        "fat_g": 2.74,
-        "carbs_g": 27.23,
-        "kcal": 139,
-        "sugar_g": 0.28,
-        "fiber_g": 3.7,
-        "calcium_mg": 11,
-        "iron_mg": 1.28,
-        "potassium_mg": 90,
-        "sodium_mg": 199
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "barley flour": {
       "display": "Barley flour",
@@ -264,19 +219,8 @@
         "silk-spice-archive",
         "taquiza-recipe-platform"
       ],
-      "fdcId": 2103259,
-      "name": "BAY LEAF",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 0,
-        "fat_g": 0,
-        "carbs_g": 0,
-        "kcal": 0,
-        "sugar_g": 0,
-        "sodium_mg": 0
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "bay leaves": {
       "display": "bay leaves",
@@ -292,19 +236,8 @@
         "the-neon-griddle",
         "virality-food-app"
       ],
-      "fdcId": 2642856,
-      "name": "BAY LEAVES",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 0,
-        "fat_g": 0,
-        "carbs_g": 0,
-        "kcal": 0,
-        "sugar_g": 0,
-        "sodium_mg": 0
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "beaten egg": {
       "display": "beaten egg",
@@ -375,16 +308,45 @@
         "skillet",
         "virality-food-app"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2705825,
+      "name": "Beef, steak, chuck",
+      "dataType": "Survey (FNDDS)",
+      "confidence": 0.5,
+      "per100g": {
+        "protein_g": 25.97,
+        "fat_g": 13.43,
+        "carbs_g": 0.21,
+        "kcal": 225,
+        "sugar_g": 0,
+        "fiber_g": 0,
+        "calcium_mg": 13,
+        "iron_mg": 3.23,
+        "potassium_mg": 308,
+        "sodium_mg": 380
+      },
+      "resolved": true
     },
     "beef meatballs": {
       "display": "Beef meatballs",
       "sites": [
         "norcook"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2626055,
+      "name": "BEEF MEATBALLS",
+      "dataType": "Branded",
+      "confidence": 1.05,
+      "per100g": {
+        "protein_g": 15.8,
+        "fat_g": 26.3,
+        "carbs_g": 3.51,
+        "kcal": 316,
+        "sugar_g": 0,
+        "fiber_g": 1.8,
+        "calcium_mg": 70,
+        "iron_mg": 1.89,
+        "sodium_mg": 526
+      },
+      "resolved": true
     },
     "beef or mutton": {
       "display": "beef or mutton",
@@ -436,8 +398,22 @@
       "sites": [
         "norcook"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 577476,
+      "name": "MARKETS OF MEIJER, BEEF SUET",
+      "dataType": "Branded",
+      "confidence": 0.74,
+      "per100g": {
+        "carbs_g": 0,
+        "fiber_g": 0,
+        "calcium_mg": 0,
+        "iron_mg": 0,
+        "protein_g": 1.79,
+        "fat_g": 94.6,
+        "kcal": 857,
+        "sugar_g": 0,
+        "sodium_mg": 9
+      },
+      "resolved": true
     },
     "beetroot": {
       "display": "Beetroot",
@@ -501,22 +477,8 @@
         "the-neon-griddle",
         "virality-food-app"
       ],
-      "fdcId": 2157235,
-      "name": "BLACK PEPPER",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 0,
-        "fat_g": 0,
-        "carbs_g": 167,
-        "kcal": 0,
-        "sugar_g": 0,
-        "fiber_g": 41.7,
-        "calcium_mg": 0,
-        "iron_mg": 0,
-        "sodium_mg": 0
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "black peppercorns": {
       "display": "black peppercorns",
@@ -528,19 +490,8 @@
         "skillet",
         "taquiza-recipe-platform"
       ],
-      "fdcId": 2546173,
-      "name": "BLACK PEPPERCORNS",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 0,
-        "fat_g": 0,
-        "carbs_g": 0,
-        "kcal": 0,
-        "sugar_g": 0,
-        "sodium_mg": 0
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "blanched almond": {
       "display": "blanched almond",
@@ -563,8 +514,22 @@
       "sites": [
         "norcook"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 577676,
+      "name": "ORGANIC BLUE MUSSELS",
+      "dataType": "Branded",
+      "confidence": 0.72,
+      "per100g": {
+        "fiber_g": 0,
+        "calcium_mg": 20,
+        "iron_mg": 5.4,
+        "protein_g": 12,
+        "fat_g": 2.2,
+        "carbs_g": 4,
+        "kcal": 90,
+        "sugar_g": 0,
+        "sodium_mg": 290
+      },
+      "resolved": true
     },
     "boiled": {
       "display": "boiled",
@@ -572,23 +537,8 @@
         "norcook",
         "skillet"
       ],
-      "fdcId": 2707513,
-      "name": "Peanuts, boiled",
-      "dataType": "Survey (FNDDS)",
-      "confidence": 0.75,
-      "per100g": {
-        "protein_g": 13.5,
-        "fat_g": 22.01,
-        "carbs_g": 21.26,
-        "kcal": 318,
-        "sugar_g": 2.47,
-        "fiber_g": 8.8,
-        "calcium_mg": 55,
-        "iron_mg": 1.01,
-        "potassium_mg": 180,
-        "sodium_mg": 751
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "boiled and sliced": {
       "display": "boiled and sliced",
@@ -664,23 +614,8 @@
         "silk-spice-archive",
         "skillet"
       ],
-      "fdcId": 171662,
-      "name": "Cereals, oats, instant, fortified, plain, prepared with water (boiling water added or microwaved)",
-      "dataType": "SR Legacy",
-      "confidence": 0.73,
-      "per100g": {
-        "sugar_g": 0.46,
-        "calcium_mg": 80,
-        "potassium_mg": 61,
-        "fat_g": 1.36,
-        "carbs_g": 11.7,
-        "kcal": 68,
-        "fiber_g": 1.7,
-        "iron_mg": 5.96,
-        "sodium_mg": 49,
-        "protein_g": 2.37
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "bone stock": {
       "display": "Bone stock",
@@ -697,22 +632,8 @@
         "norcook",
         "skillet"
       ],
-      "fdcId": 2058078,
-      "name": "BREAD",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 3.57,
-        "fat_g": 0,
-        "carbs_g": 32.1,
-        "kcal": 146,
-        "sugar_g": 0,
-        "fiber_g": 3.6,
-        "calcium_mg": 0,
-        "iron_mg": 0,
-        "sodium_mg": 354
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "breadcrumbs": {
       "display": "breadcrumbs",
@@ -724,17 +645,8 @@
         "the-neon-griddle",
         "virality-food-app"
       ],
-      "fdcId": 2290286,
-      "name": "BREADCRUMBS, ORIGINAL",
-      "dataType": "Branded",
-      "confidence": 0.9,
-      "per100g": {
-        "fat_g": 0,
-        "kcal": 0,
-        "calcium_mg": 0,
-        "iron_mg": 0
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "breadcrumbs soaked in 100 ml milk": {
       "display": "breadcrumbs soaked in 100 ml milk",
@@ -773,8 +685,19 @@
       "sites": [
         "norcook"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 719322,
+      "name": "BROWN BUTTER",
+      "dataType": "Branded",
+      "confidence": 1.05,
+      "per100g": {
+        "protein_g": 0,
+        "fat_g": 100,
+        "carbs_g": 0,
+        "kcal": 867,
+        "sugar_g": 0,
+        "sodium_mg": 0
+      },
+      "resolved": true
     },
     "brown cheese": {
       "display": "Brown cheese",
@@ -814,16 +737,41 @@
         "the-neon-griddle",
         "virality-food-app"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 1630185,
+      "name": "BROWN SUGAR",
+      "dataType": "Branded",
+      "confidence": 1.05,
+      "per100g": {
+        "protein_g": 0,
+        "fat_g": 0,
+        "carbs_g": 100,
+        "kcal": 375,
+        "sugar_g": 100,
+        "sodium_mg": 0
+      },
+      "resolved": true
     },
     "brunost": {
       "display": "Brunost",
       "sites": [
         "norcook"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2286226,
+      "name": "BRUNOST COLLECTION CARAMORE",
+      "dataType": "Branded",
+      "confidence": 0.9,
+      "per100g": {
+        "protein_g": 10.7,
+        "fat_g": 28.6,
+        "carbs_g": 46.4,
+        "kcal": 500,
+        "sugar_g": 46.4,
+        "fiber_g": 0,
+        "calcium_mg": 500,
+        "iron_mg": 0,
+        "sodium_mg": 286
+      },
+      "resolved": true
     },
     "bundle of birch twigs": {
       "display": "bundle of birch twigs",
@@ -886,8 +834,23 @@
         "the-neon-griddle",
         "virality-food-app"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2705393,
+      "name": "Buttermilk",
+      "dataType": "Survey (FNDDS)",
+      "confidence": 1.2,
+      "per100g": {
+        "protein_g": 3.46,
+        "fat_g": 1.08,
+        "carbs_g": 4.81,
+        "kcal": 43,
+        "sugar_g": 5.36,
+        "fiber_g": 0,
+        "calcium_mg": 120,
+        "iron_mg": 0.01,
+        "potassium_mg": 158,
+        "sodium_mg": 92
+      },
+      "resolved": true
     },
     "cabbage": {
       "display": "cabbage",
@@ -898,23 +861,8 @@
         "skillet",
         "virality-food-app"
       ],
-      "fdcId": 170392,
-      "name": "Cabbage, kimchi",
-      "dataType": "SR Legacy",
-      "confidence": 0.9,
-      "per100g": {
-        "fat_g": 0.5,
-        "carbs_g": 2.4,
-        "kcal": 15,
-        "sugar_g": 1.06,
-        "calcium_mg": 33,
-        "potassium_mg": 151,
-        "protein_g": 1.1,
-        "fiber_g": 1.6,
-        "iron_mg": 2.5,
-        "sodium_mg": 498
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "candied peel": {
       "display": "Candied peel",
@@ -936,8 +884,22 @@
         "skillet",
         "the-neon-griddle"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2412103,
+      "name": "CAPERS",
+      "dataType": "Branded",
+      "confidence": 1.05,
+      "per100g": {
+        "protein_g": 0,
+        "fat_g": 0,
+        "carbs_g": 6.67,
+        "kcal": 27,
+        "sugar_g": 0,
+        "fiber_g": 6.7,
+        "calcium_mg": 0,
+        "iron_mg": 1.2,
+        "sodium_mg": 2670
+      },
+      "resolved": true
     },
     "caraway": {
       "display": "caraway",
@@ -946,19 +908,8 @@
         "norcook",
         "skillet"
       ],
-      "fdcId": 2670757,
-      "name": "CARAWAY",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 0,
-        "fat_g": 0,
-        "carbs_g": 0,
-        "kcal": 0,
-        "sugar_g": 0,
-        "sodium_mg": 0
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "caraway seeds": {
       "display": "caraway seeds",
@@ -967,18 +918,8 @@
         "norcook",
         "skillet"
       ],
-      "fdcId": 579075,
-      "name": "CARAWAY SEEDS",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "fat_g": 0,
-        "carbs_g": 0,
-        "sodium_mg": 0,
-        "protein_g": 0,
-        "kcal": 0
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "cardamom": {
       "display": "Cardamom",
@@ -1001,23 +942,8 @@
         "skillet",
         "virality-food-app"
       ],
-      "fdcId": 170500,
-      "name": "Carrot, dehydrated",
-      "dataType": "SR Legacy",
-      "confidence": 0.89,
-      "per100g": {
-        "sugar_g": 38.8,
-        "protein_g": 8.1,
-        "fiber_g": 23.6,
-        "iron_mg": 3.93,
-        "sodium_mg": 275,
-        "fat_g": 1.49,
-        "carbs_g": 79.6,
-        "kcal": 341,
-        "calcium_mg": 212,
-        "potassium_mg": 2540
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "carrot and 1 onion": {
       "display": "carrot and 1 onion",
@@ -1039,8 +965,23 @@
         "skillet",
         "the-neon-griddle"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2413282,
+      "name": "CARROTS",
+      "dataType": "Branded",
+      "confidence": 1.05,
+      "per100g": {
+        "protein_g": 1.28,
+        "fat_g": 0,
+        "carbs_g": 8.97,
+        "kcal": 38,
+        "sugar_g": 6.41,
+        "fiber_g": 2.6,
+        "calcium_mg": 26,
+        "iron_mg": 0.51,
+        "potassium_mg": 321,
+        "sodium_mg": 77
+      },
+      "resolved": true
     },
     "carrots and 1 onion": {
       "display": "carrots and 1 onion",
@@ -1084,8 +1025,22 @@
         "skillet",
         "virality-food-app"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 1943515,
+      "name": "CHEESE",
+      "dataType": "Branded",
+      "confidence": 1.05,
+      "per100g": {
+        "protein_g": 21.1,
+        "fat_g": 24.6,
+        "carbs_g": 2.46,
+        "kcal": 331,
+        "sugar_g": 0,
+        "fiber_g": 0,
+        "calcium_mg": 0,
+        "iron_mg": 0,
+        "sodium_mg": 599
+      },
+      "resolved": true
     },
     "chives": {
       "display": "Chives",
@@ -1094,22 +1049,8 @@
         "skillet",
         "the-neon-griddle"
       ],
-      "fdcId": 2673992,
-      "name": "CHIVES",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 0,
-        "fat_g": 0,
-        "carbs_g": 0,
-        "kcal": 0,
-        "sugar_g": 0,
-        "fiber_g": 0,
-        "calcium_mg": 0,
-        "iron_mg": 0,
-        "sodium_mg": 0
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "chives to finish": {
       "display": "chives to finish",
@@ -1132,8 +1073,22 @@
       "sites": [
         "norcook"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 520301,
+      "name": "CHOPPED TOMATOES",
+      "dataType": "Branded",
+      "confidence": 1.05,
+      "per100g": {
+        "calcium_mg": 15,
+        "iron_mg": 1.11,
+        "protein_g": 1.23,
+        "fat_g": 0.2,
+        "carbs_g": 3.23,
+        "kcal": 22,
+        "sugar_g": 3.23,
+        "fiber_g": 1,
+        "sodium_mg": 88
+      },
+      "resolved": true
     },
     "cinnamon": {
       "display": "cinnamon",
@@ -1146,23 +1101,8 @@
         "the-neon-griddle",
         "virality-food-app"
       ],
-      "fdcId": 2670917,
-      "name": "CINNAMON",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 0,
-        "fat_g": 0,
-        "carbs_g": 0,
-        "kcal": 0,
-        "sugar_g": 0,
-        "fiber_g": 0,
-        "calcium_mg": 0,
-        "iron_mg": 0,
-        "potassium_mg": 0,
-        "sodium_mg": 0
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "cleaned": {
       "display": "cleaned",
@@ -1170,22 +1110,8 @@
         "hongkitchen",
         "norcook"
       ],
-      "fdcId": 2622503,
-      "name": "CLEANED OCTOPUS",
-      "dataType": "Branded",
-      "confidence": 0.9,
-      "per100g": {
-        "protein_g": 14,
-        "fat_g": 0,
-        "carbs_g": 0.5,
-        "kcal": 60,
-        "sugar_g": 0,
-        "fiber_g": 0,
-        "calcium_mg": 50,
-        "iron_mg": 5.22,
-        "sodium_mg": 270
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "clear spiced mutton and beef broth": {
       "display": "clear spiced mutton and beef broth",
@@ -1200,8 +1126,19 @@
       "sites": [
         "norcook"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 169802,
+      "name": "Cloudberries, raw (Alaska Native)",
+      "dataType": "SR Legacy",
+      "confidence": 1.05,
+      "per100g": {
+        "fat_g": 0.8,
+        "carbs_g": 8.6,
+        "kcal": 51,
+        "calcium_mg": 18,
+        "protein_g": 2.4,
+        "iron_mg": 0.7
+      },
+      "resolved": true
     },
     "cloves": {
       "display": "cloves",
@@ -1235,22 +1172,8 @@
         "norcook",
         "skillet"
       ],
-      "fdcId": 2167906,
-      "name": "COCONUT",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 3.57,
-        "fat_g": 35.7,
-        "carbs_g": 46.4,
-        "kcal": 500,
-        "sugar_g": 42.9,
-        "fiber_g": 3.6,
-        "calcium_mg": 0,
-        "iron_mg": 1.93,
-        "sodium_mg": 261
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "coconut oil": {
       "display": "coconut oil",
@@ -1282,22 +1205,8 @@
         "norcook",
         "skillet"
       ],
-      "fdcId": 2099857,
-      "name": "COD",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 12.4,
-        "fat_g": 2.94,
-        "carbs_g": 5.29,
-        "kcal": 100,
-        "sugar_g": 0,
-        "fiber_g": 0.6,
-        "calcium_mg": 35,
-        "iron_mg": 0.85,
-        "sodium_mg": 418
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "cod liver": {
       "display": "Cod liver",
@@ -1321,22 +1230,8 @@
         "norcook",
         "skillet"
       ],
-      "fdcId": 2091869,
-      "name": "COFFEE",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 2.38,
-        "fat_g": 23.8,
-        "carbs_g": 21.4,
-        "kcal": 310,
-        "sugar_g": 19,
-        "fiber_g": 0,
-        "calcium_mg": 48,
-        "iron_mg": 0,
-        "sodium_mg": 101
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "cognac": {
       "display": "Cognac",
@@ -1378,8 +1273,21 @@
       "sites": [
         "norcook"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 175178,
+      "name": "Fish, cod, Pacific, cooked",
+      "dataType": "SR Legacy",
+      "confidence": 0.5,
+      "per100g": {
+        "protein_g": 20.4,
+        "iron_mg": 0.16,
+        "sodium_mg": 134,
+        "fat_g": 0.25,
+        "carbs_g": 0,
+        "kcal": 84,
+        "calcium_mg": 17,
+        "potassium_mg": 372
+      },
+      "resolved": true
     },
     "cooked egg yolk": {
       "display": "Cooked egg yolk",
@@ -1444,8 +1352,23 @@
       "sites": [
         "norcook"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2708157,
+      "name": "Crackers, flatbread",
+      "dataType": "Survey (FNDDS)",
+      "confidence": 0.5,
+      "per100g": {
+        "protein_g": 9.85,
+        "fat_g": 8.25,
+        "carbs_g": 75.23,
+        "kcal": 412,
+        "sugar_g": 2.92,
+        "fiber_g": 10.2,
+        "calcium_mg": 24,
+        "iron_mg": 3.51,
+        "potassium_mg": 224,
+        "sodium_mg": 632
+      },
+      "resolved": true
     },
     "crushed cardamom seeds": {
       "display": "crushed cardamom seeds",
@@ -1492,23 +1415,8 @@
         "skillet",
         "virality-food-app"
       ],
-      "fdcId": 2709821,
-      "name": "Cucumber salad made with cucumber and vinegar",
-      "dataType": "Survey (FNDDS)",
-      "confidence": 0.9,
-      "per100g": {
-        "protein_g": 0.5,
-        "fat_g": 0.13,
-        "carbs_g": 6.79,
-        "kcal": 34,
-        "sugar_g": 5.33,
-        "fiber_g": 0.5,
-        "calcium_mg": 14,
-        "iron_mg": 0.07,
-        "potassium_mg": 137,
-        "sodium_mg": 236
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "cured ham": {
       "display": "Cured ham",
@@ -1545,8 +1453,23 @@
         "skillet",
         "virality-food-app"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2460230,
+      "name": "DARK CHOCOLATE",
+      "dataType": "Branded",
+      "confidence": 1.05,
+      "per100g": {
+        "protein_g": 13.2,
+        "fat_g": 42.1,
+        "carbs_g": 39.5,
+        "kcal": 526,
+        "sugar_g": 21,
+        "fiber_g": 10.5,
+        "calcium_mg": 139,
+        "iron_mg": 7.89,
+        "potassium_mg": 571,
+        "sodium_mg": 26
+      },
+      "resolved": true
     },
     "dark or golden syrup": {
       "display": "dark or golden syrup",
@@ -1562,18 +1485,8 @@
         "norcook",
         "the-neon-griddle"
       ],
-      "fdcId": 1132945,
-      "name": "DIJON MUSTARD, DIJON",
-      "dataType": "Branded",
-      "confidence": 0.9,
-      "per100g": {
-        "protein_g": 0,
-        "fat_g": 0,
-        "carbs_g": 0,
-        "kcal": 0,
-        "sodium_mg": 1100
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "dill": {
       "display": "Dill",
@@ -1581,22 +1494,8 @@
         "norcook",
         "skillet"
       ],
-      "fdcId": 324653,
-      "name": "Pickles, cucumber, dill or kosher dill",
-      "dataType": "Foundation",
-      "confidence": 1.25,
-      "per100g": {
-        "sodium_mg": 808,
-        "calcium_mg": 54,
-        "potassium_mg": 112,
-        "fat_g": 0.43,
-        "carbs_g": 1.99,
-        "protein_g": 0.48,
-        "fiber_g": 1,
-        "iron_mg": 0.23,
-        "kcal": 12
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "dill sprigs": {
       "display": "dill sprigs",
@@ -1630,16 +1529,46 @@
         "norcook",
         "taquiza-recipe-platform"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 170938,
+      "name": "Spices, thyme, dried",
+      "dataType": "SR Legacy",
+      "confidence": 0.5,
+      "per100g": {
+        "fat_g": 7.43,
+        "carbs_g": 63.9,
+        "kcal": 276,
+        "calcium_mg": 1890,
+        "potassium_mg": 814,
+        "protein_g": 9.11,
+        "iron_mg": 124,
+        "sodium_mg": 55,
+        "fiber_g": 37,
+        "sugar_g": 1.71
+      },
+      "resolved": true
     },
     "dried yeast": {
       "display": "dried yeast",
       "sites": [
         "norcook"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2710005,
+      "name": "Yeast",
+      "dataType": "Survey (FNDDS)",
+      "confidence": 0.5,
+      "per100g": {
+        "protein_g": 40.44,
+        "fat_g": 7.61,
+        "carbs_g": 41.22,
+        "kcal": 325,
+        "sugar_g": 0,
+        "fiber_g": 26.9,
+        "calcium_mg": 30,
+        "iron_mg": 2.17,
+        "potassium_mg": 955,
+        "sodium_mg": 51
+      },
+      "resolved": true
     },
     "dry breadcrumbs or crushed rusks": {
       "display": "dry breadcrumbs or crushed rusks",
@@ -1668,8 +1597,23 @@
         "norcook",
         "skillet"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 175043,
+      "name": "Leavening agents, yeast, baker's, active dry",
+      "dataType": "SR Legacy",
+      "confidence": 0.5,
+      "per100g": {
+        "fat_g": 7.61,
+        "carbs_g": 41.2,
+        "kcal": 325,
+        "calcium_mg": 30,
+        "potassium_mg": 955,
+        "protein_g": 40.4,
+        "fiber_g": 26.9,
+        "iron_mg": 2.17,
+        "sodium_mg": 51,
+        "sugar_g": 0
+      },
+      "resolved": true
     },
     "dry-cured": {
       "display": "dry-cured",
@@ -1690,22 +1634,8 @@
         "the-neon-griddle",
         "virality-food-app"
       ],
-      "fdcId": 2575290,
-      "name": "EGG",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 6.41,
-        "fat_g": 28.8,
-        "carbs_g": 57.7,
-        "kcal": 513,
-        "sugar_g": 54.5,
-        "fiber_g": 3.2,
-        "calcium_mg": 128,
-        "iron_mg": 0,
-        "sodium_mg": 176
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "egg beaten with a splash of milk": {
       "display": "egg beaten with a splash of milk",
@@ -1721,23 +1651,8 @@
         "hongkitchen",
         "norcook"
       ],
-      "fdcId": 2707334,
-      "name": "Egg white sandwich",
-      "dataType": "Survey (FNDDS)",
-      "confidence": 0.89,
-      "per100g": {
-        "protein_g": 9.41,
-        "fat_g": 3.62,
-        "carbs_g": 24.1,
-        "kcal": 166,
-        "sugar_g": 2.16,
-        "fiber_g": 1.8,
-        "calcium_mg": 89,
-        "iron_mg": 2.13,
-        "potassium_mg": 130,
-        "sodium_mg": 357
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "egg whites": {
       "display": "egg whites",
@@ -1747,8 +1662,23 @@
         "skillet",
         "the-neon-griddle"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2059170,
+      "name": "EGG WHITES",
+      "dataType": "Branded",
+      "confidence": 1.05,
+      "per100g": {
+        "protein_g": 10.9,
+        "fat_g": 0,
+        "carbs_g": 0,
+        "kcal": 54,
+        "sugar_g": 0,
+        "fiber_g": 0,
+        "calcium_mg": 0,
+        "iron_mg": 0,
+        "potassium_mg": 163,
+        "sodium_mg": 163
+      },
+      "resolved": true
     },
     "egg yolk": {
       "display": "egg yolk",
@@ -1798,22 +1728,8 @@
         "the-neon-griddle",
         "virality-food-app"
       ],
-      "fdcId": 2498468,
-      "name": "EGGS",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 3.57,
-        "fat_g": 35.7,
-        "carbs_g": 57.1,
-        "kcal": 571,
-        "sugar_g": 53.6,
-        "fiber_g": 0,
-        "calcium_mg": 71,
-        "iron_mg": 1.29,
-        "sodium_mg": 107
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "fast-action yeast": {
       "display": "fast-action yeast",
@@ -1821,8 +1737,23 @@
         "norcook",
         "skillet"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2710005,
+      "name": "Yeast",
+      "dataType": "Survey (FNDDS)",
+      "confidence": 0.5,
+      "per100g": {
+        "protein_g": 40.44,
+        "fat_g": 7.61,
+        "carbs_g": 41.22,
+        "kcal": 325,
+        "sugar_g": 0,
+        "fiber_g": 26.9,
+        "calcium_mg": 30,
+        "iron_mg": 2.17,
+        "potassium_mg": 955,
+        "sodium_mg": 51
+      },
+      "resolved": true
     },
     "fenalår and morrpølse": {
       "display": "fenalår and morrpølse",
@@ -1881,8 +1812,23 @@
       "sites": [
         "norcook"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 171606,
+      "name": "Fish broth",
+      "dataType": "SR Legacy",
+      "confidence": 0.6,
+      "per100g": {
+        "sugar_g": 0.09,
+        "calcium_mg": 30,
+        "potassium_mg": 86,
+        "fat_g": 0.6,
+        "carbs_g": 0.4,
+        "kcal": 16,
+        "fiber_g": 0,
+        "iron_mg": 0.21,
+        "protein_g": 2,
+        "sodium_mg": 200
+      },
+      "resolved": true
     },
     "fish balls": {
       "display": "fish balls",
@@ -2012,8 +1958,22 @@
       "sites": [
         "norcook"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 172233,
+      "name": "Dill weed, fresh",
+      "dataType": "SR Legacy",
+      "confidence": 0.9,
+      "per100g": {
+        "fat_g": 1.12,
+        "carbs_g": 7.02,
+        "kcal": 43,
+        "calcium_mg": 208,
+        "potassium_mg": 738,
+        "protein_g": 3.46,
+        "iron_mg": 6.59,
+        "sodium_mg": 61,
+        "fiber_g": 2.1
+      },
+      "resolved": true
     },
     "fresh live brown crabs": {
       "display": "fresh live brown crabs",
@@ -2104,8 +2064,23 @@
       "sites": [
         "norcook"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2118057,
+      "name": "FRUIT JUICE",
+      "dataType": "Branded",
+      "confidence": 1.05,
+      "per100g": {
+        "protein_g": 0,
+        "fat_g": 0,
+        "carbs_g": 13.6,
+        "kcal": 55,
+        "sugar_g": 11.4,
+        "fiber_g": 0.4,
+        "calcium_mg": 0,
+        "iron_mg": 0.31,
+        "potassium_mg": 89,
+        "sodium_mg": 6
+      },
+      "resolved": true
     },
     "game stock": {
       "display": "Game stock",
@@ -2224,8 +2199,23 @@
         "norcook",
         "skillet"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2707145,
+      "name": "Gravy, beef",
+      "dataType": "Survey (FNDDS)",
+      "confidence": 1.02,
+      "per100g": {
+        "protein_g": 3.75,
+        "fat_g": 2.36,
+        "carbs_g": 4.81,
+        "kcal": 53,
+        "sugar_g": 0.21,
+        "fiber_g": 0.4,
+        "calcium_mg": 6,
+        "iron_mg": 0.7,
+        "potassium_mg": 81,
+        "sodium_mg": 633
+      },
+      "resolved": true
     },
     "green cabbage": {
       "display": "green cabbage",
@@ -2373,18 +2363,8 @@
         "modern-heritage-kitchen",
         "norcook"
       ],
-      "fdcId": 579072,
-      "name": "GROUND CLOVES",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "fat_g": 0,
-        "carbs_g": 0,
-        "sodium_mg": 0,
-        "protein_g": 0,
-        "kcal": 0
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "ground ginger": {
       "display": "ground ginger",
@@ -2394,8 +2374,23 @@
         "modern-heritage-kitchen",
         "norcook"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 170926,
+      "name": "Spices, ginger, ground",
+      "dataType": "SR Legacy",
+      "confidence": 0.5,
+      "per100g": {
+        "sugar_g": 3.39,
+        "protein_g": 8.98,
+        "fiber_g": 14.1,
+        "iron_mg": 19.8,
+        "sodium_mg": 27,
+        "fat_g": 4.24,
+        "carbs_g": 71.6,
+        "kcal": 335,
+        "calcium_mg": 114,
+        "potassium_mg": 1320
+      },
+      "resolved": true
     },
     "ground nutmeg": {
       "display": "ground nutmeg",
@@ -2403,18 +2398,8 @@
         "medina",
         "norcook"
       ],
-      "fdcId": 384464,
-      "name": "GROUND NUTMEG",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "fat_g": 0,
-        "carbs_g": 0,
-        "sodium_mg": 0,
-        "protein_g": 0,
-        "kcal": 0
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "ground pork": {
       "display": "ground pork",
@@ -2489,8 +2474,23 @@
         "norcook",
         "skillet"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 173424,
+      "name": "Egg, whole, cooked, hard-boiled",
+      "dataType": "SR Legacy",
+      "confidence": 0.5,
+      "per100g": {
+        "sugar_g": 1.12,
+        "fiber_g": 0,
+        "kcal": 155,
+        "protein_g": 12.6,
+        "iron_mg": 1.19,
+        "sodium_mg": 124,
+        "calcium_mg": 50,
+        "potassium_mg": 126,
+        "fat_g": 10.6,
+        "carbs_g": 1.12
+      },
+      "resolved": true
     },
     "hard-boiled egg yolks": {
       "display": "hard-boiled egg yolks",
@@ -2586,22 +2586,8 @@
         "norcook",
         "skillet"
       ],
-      "fdcId": 1912464,
-      "name": "ICING",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 0,
-        "fat_g": 25.7,
-        "carbs_g": 65.7,
-        "kcal": 486,
-        "sugar_g": 62.9,
-        "fiber_g": 0,
-        "calcium_mg": 0,
-        "iron_mg": 0,
-        "sodium_mg": 114
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "icing sugar": {
       "display": "icing sugar",
@@ -2634,20 +2620,8 @@
         "norcook",
         "skillet"
       ],
-      "fdcId": 1851575,
-      "name": "SCRUMPTIOUS PANTRY, TOMATO CATSUP, EARTHY WITH ROSEMARY AND JUNIPER BERRIES, EARTHY WITH ROSEMARY AND JUNIPER BERRIES",
-      "dataType": "Branded",
-      "confidence": 0.93,
-      "per100g": {
-        "protein_g": 0,
-        "fat_g": 0,
-        "carbs_g": 12.5,
-        "kcal": 62,
-        "sugar_g": 6.25,
-        "fiber_g": 0,
-        "sodium_mg": 375
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "kept well chilled": {
       "display": "kept well chilled",
@@ -2702,8 +2676,23 @@
       "sites": [
         "norcook"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 1458338,
+      "name": "LAMB BONE-IN LAMB LEGS",
+      "dataType": "Branded",
+      "confidence": 0.75,
+      "per100g": {
+        "protein_g": 21.4,
+        "fat_g": 4.46,
+        "carbs_g": 0,
+        "kcal": 125,
+        "sugar_g": 0,
+        "fiber_g": 0,
+        "calcium_mg": 11,
+        "iron_mg": 1.65,
+        "potassium_mg": 348,
+        "sodium_mg": 62
+      },
+      "resolved": true
     },
     "lamb ribs": {
       "display": "Lamb ribs",
@@ -2827,19 +2816,8 @@
         "taquiza-recipe-platform",
         "the-neon-griddle"
       ],
-      "fdcId": 2438529,
-      "name": "LEMON JUICE",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 0,
-        "fat_g": 0,
-        "carbs_g": 0,
-        "kcal": 0,
-        "sugar_g": 0,
-        "sodium_mg": 0
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "lemon wedges": {
       "display": "Lemon wedges",
@@ -2888,8 +2866,23 @@
       "sites": [
         "norcook"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2706349,
+      "name": "Lobster",
+      "dataType": "Survey (FNDDS)",
+      "confidence": 1.2,
+      "per100g": {
+        "protein_g": 20.91,
+        "fat_g": 0.95,
+        "carbs_g": 0,
+        "kcal": 97,
+        "sugar_g": 0,
+        "fiber_g": 0,
+        "calcium_mg": 106,
+        "iron_mg": 0.33,
+        "potassium_mg": 253,
+        "sodium_mg": 535
+      },
+      "resolved": true
     },
     "lye": {
       "display": "Lye",
@@ -2929,22 +2922,8 @@
         "norcook",
         "skillet"
       ],
-      "fdcId": 2068438,
-      "name": "MACKEREL",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 25,
-        "fat_g": 5.36,
-        "carbs_g": 0,
-        "kcal": 161,
-        "sugar_g": 0,
-        "fiber_g": 0,
-        "calcium_mg": 71,
-        "iron_mg": 1.93,
-        "sodium_mg": 518
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "marzipan": {
       "display": "Marzipan",
@@ -2952,23 +2931,8 @@
         "norcook",
         "skillet"
       ],
-      "fdcId": 2612441,
-      "name": "CLASSIC MARZIPAN DARK CHOCOLATE FILLED WITH MARZIPAN, CLASSIC MARZIPAN",
-      "dataType": "Branded",
-      "confidence": 1.23,
-      "per100g": {
-        "protein_g": 10.7,
-        "fat_g": 35.7,
-        "carbs_g": 46.4,
-        "kcal": 571,
-        "sugar_g": 39.3,
-        "fiber_g": 7.1,
-        "calcium_mg": 107,
-        "iron_mg": 7.14,
-        "potassium_mg": 464,
-        "sodium_mg": 0
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "mashed": {
       "display": "mashed",
@@ -2976,23 +2940,8 @@
         "hongkitchen",
         "norcook"
       ],
-      "fdcId": 170699,
-      "name": "Fast foods, potato, mashed",
-      "dataType": "SR Legacy",
-      "confidence": 0.74,
-      "per100g": {
-        "protein_g": 1.65,
-        "fiber_g": 1.3,
-        "iron_mg": 0.31,
-        "sodium_mg": 306,
-        "fat_g": 2.82,
-        "carbs_g": 14.6,
-        "kcal": 89,
-        "sugar_g": 0.5,
-        "calcium_mg": 18,
-        "potassium_mg": 286
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "mayonnaise": {
       "display": "mayonnaise",
@@ -3048,8 +2997,22 @@
       "sites": [
         "norcook"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2533526,
+      "name": "MERINGUE",
+      "dataType": "Branded",
+      "confidence": 1.05,
+      "per100g": {
+        "protein_g": 0,
+        "fat_g": 0,
+        "carbs_g": 66.7,
+        "kcal": 286,
+        "sugar_g": 47.6,
+        "fiber_g": 0,
+        "calcium_mg": 0,
+        "iron_mg": 0,
+        "sodium_mg": 48
+      },
+      "resolved": true
     },
     "milk": {
       "display": "milk",
@@ -3142,23 +3105,8 @@
         "skillet",
         "the-neon-griddle"
       ],
-      "fdcId": 2433755,
-      "name": "MUSHROOMS",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 0.88,
-        "fat_g": 0,
-        "carbs_g": 1.76,
-        "kcal": 7,
-        "sugar_g": 0,
-        "fiber_g": 1.3,
-        "calcium_mg": 4,
-        "iron_mg": 0.44,
-        "potassium_mg": 48,
-        "sodium_mg": 119
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "mustard": {
       "display": "Mustard",
@@ -3199,8 +3147,21 @@
         "norcook",
         "skillet"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 167634,
+      "name": "Mutton, cooked, roasted (Navajo)",
+      "dataType": "SR Legacy",
+      "confidence": 1.01,
+      "per100g": {
+        "carbs_g": 0.08,
+        "kcal": 234,
+        "fat_g": 11.1,
+        "calcium_mg": 10,
+        "potassium_mg": 409,
+        "protein_g": 33.4,
+        "iron_mg": 4.76,
+        "sodium_mg": 135
+      },
+      "resolved": true
     },
     "mutton or ham broth": {
       "display": "mutton or ham broth",
@@ -3290,22 +3251,8 @@
         "skillet",
         "virality-food-app"
       ],
-      "fdcId": 2438059,
-      "name": "ONION",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 10.9,
-        "fat_g": 0.78,
-        "carbs_g": 59.4,
-        "kcal": 289,
-        "sugar_g": 7.03,
-        "fiber_g": 2.3,
-        "calcium_mg": 16,
-        "iron_mg": 3.52,
-        "sodium_mg": 430
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "onions": {
       "display": "onions",
@@ -3314,8 +3261,23 @@
         "norcook",
         "skillet"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2709795,
+      "name": "Onions, raw",
+      "dataType": "Survey (FNDDS)",
+      "confidence": 1.05,
+      "per100g": {
+        "protein_g": 0.86,
+        "fat_g": 0.08,
+        "carbs_g": 8.46,
+        "kcal": 38,
+        "sugar_g": 5.8,
+        "fiber_g": 1.7,
+        "calcium_mg": 17,
+        "iron_mg": 0.24,
+        "potassium_mg": 171,
+        "sodium_mg": 1
+      },
+      "resolved": true
     },
     "pan drippings": {
       "display": "pan drippings",
@@ -3323,8 +3285,23 @@
         "norcook",
         "skillet"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2710165,
+      "name": "Animal fat or drippings",
+      "dataType": "Survey (FNDDS)",
+      "confidence": 0.5,
+      "per100g": {
+        "protein_g": 2.23,
+        "fat_g": 92.18,
+        "carbs_g": 0,
+        "kcal": 841,
+        "sugar_g": 0,
+        "fiber_g": 0,
+        "calcium_mg": 5,
+        "iron_mg": 0.23,
+        "potassium_mg": 21,
+        "sodium_mg": 604
+      },
+      "resolved": true
     },
     "parsley": {
       "display": "Parsley",
@@ -3360,22 +3337,8 @@
         "norcook",
         "silk-spice-archive"
       ],
-      "fdcId": 2639764,
-      "name": "PEELED SHRIMP",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 6.76,
-        "fat_g": 0.59,
-        "carbs_g": 0.29,
-        "kcal": 35,
-        "sugar_g": 0,
-        "fiber_g": 0.9,
-        "calcium_mg": 18,
-        "iron_mg": 0.53,
-        "sodium_mg": 35
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "pepper": {
       "display": "pepper",
@@ -3387,22 +3350,8 @@
         "norcook",
         "skillet"
       ],
-      "fdcId": 1889244,
-      "name": "PEPPER",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 0,
-        "fat_g": 0,
-        "carbs_g": 66.7,
-        "kcal": 333,
-        "sugar_g": 0,
-        "fiber_g": 33.3,
-        "calcium_mg": 437,
-        "iron_mg": 28.9,
-        "sodium_mg": 0
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "pepper and a pinch of sugar": {
       "display": "pepper and a pinch of sugar",
@@ -3441,16 +3390,45 @@
       "sites": [
         "norcook"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2076398,
+      "name": "PICKLED BEETS",
+      "dataType": "Branded",
+      "confidence": 1.05,
+      "per100g": {
+        "protein_g": 0,
+        "fat_g": 0,
+        "carbs_g": 17.9,
+        "kcal": 71,
+        "sugar_g": 14.3,
+        "fiber_g": 0,
+        "calcium_mg": 0,
+        "iron_mg": 0,
+        "sodium_mg": 107
+      },
+      "resolved": true
     },
     "pickled herring": {
       "display": "Pickled herring",
       "sites": [
         "norcook"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 175118,
+      "name": "Fish, herring, Atlantic, pickled",
+      "dataType": "SR Legacy",
+      "confidence": 0.5,
+      "per100g": {
+        "sugar_g": 7.71,
+        "protein_g": 14.2,
+        "fiber_g": 0,
+        "iron_mg": 1.22,
+        "sodium_mg": 870,
+        "calcium_mg": 77,
+        "fat_g": 18,
+        "carbs_g": 9.64,
+        "kcal": 262,
+        "potassium_mg": 69
+      },
+      "resolved": true
     },
     "pickled herring fillets": {
       "display": "pickled herring fillets",
@@ -3497,23 +3475,8 @@
         "skillet",
         "virality-food-app"
       ],
-      "fdcId": 2526071,
-      "name": "Pork Belly Skins",
-      "dataType": "Branded",
-      "confidence": 0.86,
-      "per100g": {
-        "protein_g": 7,
-        "fat_g": 66,
-        "carbs_g": 0,
-        "kcal": 621,
-        "sugar_g": 0,
-        "fiber_g": 0,
-        "calcium_mg": 22,
-        "iron_mg": 0.46,
-        "potassium_mg": 124,
-        "sodium_mg": 378
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "pork belly ribs": {
       "display": "pork belly ribs",
@@ -3540,22 +3503,8 @@
         "norcook",
         "skillet"
       ],
-      "fdcId": 168320,
-      "name": "HORMEL ALWAYS TENDER, Boneless Pork Loin, Fresh Pork",
-      "dataType": "SR Legacy",
-      "confidence": 0.73,
-      "per100g": {
-        "carbs_g": 0.76,
-        "fat_g": 7.18,
-        "sugar_g": 0.08,
-        "protein_g": 19,
-        "iron_mg": 0.6,
-        "kcal": 145,
-        "calcium_mg": 4,
-        "potassium_mg": 310,
-        "sodium_mg": 358
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "pork roast with rind": {
       "display": "pork roast with rind",
@@ -3589,8 +3538,23 @@
       "sites": [
         "norcook"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2161392,
+      "name": "POTATO SALAD",
+      "dataType": "Branded",
+      "confidence": 1.05,
+      "per100g": {
+        "protein_g": 1.43,
+        "fat_g": 11.4,
+        "carbs_g": 15,
+        "kcal": 171,
+        "sugar_g": 3.57,
+        "fiber_g": 2.1,
+        "calcium_mg": 8,
+        "iron_mg": 1.43,
+        "potassium_mg": 312,
+        "sodium_mg": 264
+      },
+      "resolved": true
     },
     "potato starch": {
       "display": "potato starch",
@@ -3600,8 +3564,23 @@
         "norcook",
         "skillet"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2671914,
+      "name": "POTATO STARCH",
+      "dataType": "Branded",
+      "confidence": 1.05,
+      "per100g": {
+        "protein_g": 0,
+        "fat_g": 0,
+        "carbs_g": 83.3,
+        "kcal": 333,
+        "sugar_g": 0,
+        "fiber_g": 0,
+        "calcium_mg": 17,
+        "iron_mg": 0,
+        "potassium_mg": 58,
+        "sodium_mg": 0
+      },
+      "resolved": true
     },
     "potatoes": {
       "display": "potatoes",
@@ -3613,23 +3592,8 @@
         "norcook",
         "virality-food-app"
       ],
-      "fdcId": 1864190,
-      "name": "POTATOES",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 7.41,
-        "fat_g": 1.85,
-        "carbs_g": 74.1,
-        "kcal": 352,
-        "sugar_g": 14.8,
-        "fiber_g": 3.7,
-        "calcium_mg": 222,
-        "iron_mg": 1.33,
-        "potassium_mg": 1040,
-        "sodium_mg": 2220
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "pre-cooked": {
       "display": "pre-cooked",
@@ -3661,19 +3625,8 @@
         "norcook",
         "silk-spice-archive"
       ],
-      "fdcId": 2434776,
-      "name": "PREPARED HORSERADISH",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 0,
-        "fat_g": 0,
-        "carbs_g": 0,
-        "kcal": 0,
-        "sugar_g": 0,
-        "sodium_mg": 0
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "prepared lutefisk": {
       "display": "prepared lutefisk",
@@ -3709,8 +3662,23 @@
         "norcook",
         "skillet"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2709212,
+      "name": "Raisins",
+      "dataType": "Survey (FNDDS)",
+      "confidence": 1.2,
+      "per100g": {
+        "protein_g": 3.3,
+        "fat_g": 0.25,
+        "carbs_g": 79.32,
+        "kcal": 299,
+        "sugar_g": 65.18,
+        "fiber_g": 4.5,
+        "calcium_mg": 62,
+        "iron_mg": 1.79,
+        "potassium_mg": 744,
+        "sodium_mg": 26
+      },
+      "resolved": true
     },
     "raspberries": {
       "display": "raspberries",
@@ -3719,22 +3687,8 @@
         "norcook",
         "skillet"
       ],
-      "fdcId": 2009907,
-      "name": "RASPBERRIES",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 0.7,
-        "fat_g": 0,
-        "carbs_g": 26.1,
-        "kcal": 106,
-        "sugar_g": 21.8,
-        "fiber_g": 4.2,
-        "calcium_mg": 14,
-        "iron_mg": 0.76,
-        "sodium_mg": 0
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "raspberry jam": {
       "display": "raspberry jam",
@@ -3818,22 +3772,8 @@
         "norcook",
         "skillet"
       ],
-      "fdcId": 2406937,
-      "name": "RED CABBAGE",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 1.54,
-        "fat_g": 0,
-        "carbs_g": 11.5,
-        "kcal": 54,
-        "sugar_g": 7.69,
-        "fiber_g": 2.3,
-        "calcium_mg": 31,
-        "iron_mg": 0.28,
-        "sodium_mg": 523
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "red chilli": {
       "display": "red chilli",
@@ -3841,20 +3781,8 @@
         "norcook",
         "skillet"
       ],
-      "fdcId": 2029555,
-      "name": "RED CHILLI IN BRINE",
-      "dataType": "Branded",
-      "confidence": 0.9,
-      "per100g": {
-        "protein_g": 3.33,
-        "fat_g": 0,
-        "carbs_g": 6.67,
-        "kcal": 67,
-        "calcium_mg": 67,
-        "iron_mg": 1.2,
-        "sodium_mg": 167
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "red onion": {
       "display": "Red onion",
@@ -3964,23 +3892,8 @@
         "norcook",
         "skillet"
       ],
-      "fdcId": 2709268,
-      "name": "Rhubarb",
-      "dataType": "Survey (FNDDS)",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 0.81,
-        "fat_g": 0.22,
-        "carbs_g": 17.45,
-        "kcal": 73,
-        "sugar_g": 14.4,
-        "fiber_g": 1.6,
-        "calcium_mg": 73,
-        "iron_mg": 0.2,
-        "potassium_mg": 233,
-        "sodium_mg": 4
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "rice pudding": {
       "display": "Rice pudding",
@@ -3996,23 +3909,8 @@
         "norcook",
         "skillet"
       ],
-      "fdcId": 173182,
-      "name": "Beverages, rich chocolate, powder",
-      "dataType": "SR Legacy",
-      "confidence": 0.75,
-      "per100g": {
-        "fat_g": 0,
-        "sugar_g": 81.8,
-        "calcium_mg": 909,
-        "potassium_mg": 0,
-        "fiber_g": 0,
-        "iron_mg": 16.4,
-        "sodium_mg": 636,
-        "protein_g": 0,
-        "carbs_g": 93,
-        "kcal": 372
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "rind on": {
       "display": "rind on",
@@ -4213,18 +4111,8 @@
         "taquiza-recipe-platform",
         "virality-food-app"
       ],
-      "fdcId": 2162651,
-      "name": "SALT",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 0,
-        "fat_g": 0,
-        "carbs_g": 1330,
-        "kcal": 0,
-        "sodium_mg": 39300
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "salt and black pepper": {
       "display": "Salt and black pepper",
@@ -4233,23 +4121,8 @@
         "skillet",
         "taquiza-recipe-platform"
       ],
-      "fdcId": 2553722,
-      "name": "SALT & BLACK PEPPER IODIZED, SALT & BLACK PEPPER",
-      "dataType": "Branded",
-      "confidence": 0.91,
-      "per100g": {
-        "protein_g": 0,
-        "fat_g": 0,
-        "carbs_g": 0,
-        "kcal": 0,
-        "sugar_g": 0,
-        "fiber_g": 0,
-        "calcium_mg": 0,
-        "iron_mg": 0,
-        "potassium_mg": 0,
-        "sodium_mg": 39300
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "salt and pepper": {
       "display": "salt and pepper",
@@ -4372,8 +4245,23 @@
       "sites": [
         "norcook"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2707201,
+      "name": "Egg omelet or scrambled egg, made with butter",
+      "dataType": "Survey (FNDDS)",
+      "confidence": 0.87,
+      "per100g": {
+        "protein_g": 11.61,
+        "fat_g": 14.64,
+        "carbs_g": 0.9,
+        "kcal": 182,
+        "sugar_g": 0.22,
+        "fiber_g": 0,
+        "calcium_mg": 46,
+        "iron_mg": 1.56,
+        "potassium_mg": 125,
+        "sodium_mg": 263
+      },
+      "resolved": true
     },
     "sea salt": {
       "display": "sea salt",
@@ -4384,22 +4272,8 @@
         "Rollcraft-sushi",
         "taquiza-recipe-platform"
       ],
-      "fdcId": 2665262,
-      "name": "SEA SALT",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 25,
-        "fat_g": 25,
-        "carbs_g": 25,
-        "kcal": 500,
-        "sugar_g": 0,
-        "fiber_g": 25,
-        "calcium_mg": 500,
-        "iron_mg": 9,
-        "sodium_mg": 1000
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "selection of cured meats: spekeskinke": {
       "display": "selection of cured meats: spekeskinke",
@@ -4441,8 +4315,22 @@
       "sites": [
         "norcook"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2071196,
+      "name": "SHREDDED COCONUT",
+      "dataType": "Branded",
+      "confidence": 1.05,
+      "per100g": {
+        "protein_g": 7.5,
+        "fat_g": 65,
+        "carbs_g": 22.5,
+        "kcal": 650,
+        "sugar_g": 7.5,
+        "fiber_g": 17.5,
+        "calcium_mg": 50,
+        "iron_mg": 3.6,
+        "sodium_mg": 38
+      },
+      "resolved": true
     },
     "shrimp": {
       "display": "shrimp",
@@ -4454,22 +4342,8 @@
         "skillet",
         "virality-food-app"
       ],
-      "fdcId": 1899566,
-      "name": "SHRIMP",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 11.8,
-        "fat_g": 0,
-        "carbs_g": 0,
-        "kcal": 47,
-        "sugar_g": 0,
-        "fiber_g": 0,
-        "calcium_mg": 71,
-        "iron_mg": 0.42,
-        "sodium_mg": 494
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "skin on": {
       "display": "skin on",
@@ -4636,8 +4510,23 @@
       "sites": [
         "norcook"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2464338,
+      "name": "NORWEGIAN STYLE STOCKFISH STEAKS, NORWEGIAN STYLE",
+      "dataType": "Branded",
+      "confidence": 0.75,
+      "per100g": {
+        "protein_g": 73.2,
+        "fat_g": 1.79,
+        "carbs_g": 0,
+        "kcal": 312,
+        "sugar_g": 0,
+        "fiber_g": 0,
+        "calcium_mg": 2240,
+        "iron_mg": 0.89,
+        "potassium_mg": 996,
+        "sodium_mg": 1250
+      },
+      "resolved": true
     },
     "strained": {
       "display": "strained",
@@ -4694,8 +4583,22 @@
         "norcook",
         "skillet"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 577476,
+      "name": "MARKETS OF MEIJER, BEEF SUET",
+      "dataType": "Branded",
+      "confidence": 0.74,
+      "per100g": {
+        "carbs_g": 0,
+        "fiber_g": 0,
+        "calcium_mg": 0,
+        "iron_mg": 0,
+        "protein_g": 1.79,
+        "fat_g": 94.6,
+        "kcal": 857,
+        "sugar_g": 0,
+        "sodium_mg": 9
+      },
+      "resolved": true
     },
     "sugar": {
       "display": "sugar",
@@ -4715,23 +4618,8 @@
         "the-neon-griddle",
         "virality-food-app"
       ],
-      "fdcId": 2707988,
-      "name": "Cookie, sugar or plain, sugar free",
-      "dataType": "Survey (FNDDS)",
-      "confidence": 1.23,
-      "per100g": {
-        "protein_g": 10.34,
-        "fat_g": 31.03,
-        "carbs_g": 50.52,
-        "kcal": 523,
-        "sugar_g": 0,
-        "fiber_g": 3.4,
-        "calcium_mg": 0,
-        "iron_mg": 2.48,
-        "potassium_mg": 202,
-        "sodium_mg": 448
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "sugar and cinnamon": {
       "display": "sugar and cinnamon",
@@ -4779,19 +4667,8 @@
         "norcook",
         "skillet"
       ],
-      "fdcId": 2150456,
-      "name": "SYRUP",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 0,
-        "fat_g": 0,
-        "carbs_g": 102,
-        "kcal": 400,
-        "sugar_g": 56.7,
-        "sodium_mg": 83
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "thick": {
       "display": "thick",
@@ -4806,8 +4683,23 @@
       "sites": [
         "norcook"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2705682,
+      "name": "Custard",
+      "dataType": "Survey (FNDDS)",
+      "confidence": 0.5,
+      "per100g": {
+        "protein_g": 5.08,
+        "fat_g": 3.64,
+        "carbs_g": 10.97,
+        "kcal": 97,
+        "sugar_g": 10.89,
+        "fiber_g": 0,
+        "calcium_mg": 117,
+        "iron_mg": 0.3,
+        "potassium_mg": 158,
+        "sodium_mg": 84
+      },
+      "resolved": true
     },
     "thick halibut steaks": {
       "display": "thick halibut steaks",
@@ -4827,19 +4719,8 @@
         "the-neon-griddle",
         "virality-food-app"
       ],
-      "fdcId": 2670766,
-      "name": "THYME",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 0,
-        "fat_g": 0,
-        "carbs_g": 0,
-        "kcal": 0,
-        "sugar_g": 0,
-        "sodium_mg": 0
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "to serve: eggesmør": {
       "display": "To serve: eggesmør",
@@ -4911,8 +4792,23 @@
         "norcook",
         "skillet"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2705682,
+      "name": "Custard",
+      "dataType": "Survey (FNDDS)",
+      "confidence": 0.5,
+      "per100g": {
+        "protein_g": 5.08,
+        "fat_g": 3.64,
+        "carbs_g": 10.97,
+        "kcal": 97,
+        "sugar_g": 10.89,
+        "fiber_g": 0,
+        "calcium_mg": 117,
+        "iron_mg": 0.3,
+        "potassium_mg": 158,
+        "sodium_mg": 84
+      },
+      "resolved": true
     },
     "vanilla sugar": {
       "display": "vanilla sugar",
@@ -4929,23 +4825,8 @@
         "norcook",
         "skillet"
       ],
-      "fdcId": 2705916,
-      "name": "Venison sausage",
-      "dataType": "Survey (FNDDS)",
-      "confidence": 0.9,
-      "per100g": {
-        "protein_g": 20.23,
-        "fat_g": 25.08,
-        "carbs_g": 0,
-        "kcal": 312,
-        "sugar_g": 0,
-        "fiber_g": 0,
-        "calcium_mg": 17,
-        "iron_mg": 2.43,
-        "potassium_mg": 287,
-        "sodium_mg": 829
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "venison roast": {
       "display": "venison roast",
@@ -5039,19 +4920,8 @@
         "taquiza-recipe-platform",
         "virality-food-app"
       ],
-      "fdcId": 2047057,
-      "name": "WATER",
-      "dataType": "Branded",
-      "confidence": 1.05,
-      "per100g": {
-        "protein_g": 0,
-        "fat_g": 0,
-        "carbs_g": 10.8,
-        "kcal": 42,
-        "sugar_g": 10.8,
-        "sodium_mg": 8
-      },
-      "resolved": true
+      "resolved": false,
+      "confidence": 0
     },
     "well chilled": {
       "display": "well chilled",
@@ -5075,8 +4945,23 @@
       "sites": [
         "norcook"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2407290,
+      "name": "WHIPPING CREAM",
+      "dataType": "Branded",
+      "confidence": 1.05,
+      "per100g": {
+        "protein_g": 0,
+        "fat_g": 30,
+        "carbs_g": 6.67,
+        "kcal": 300,
+        "sugar_g": 6.67,
+        "fiber_g": 0,
+        "calcium_mg": 67,
+        "iron_mg": 0,
+        "potassium_mg": 133,
+        "sodium_mg": 33
+      },
+      "resolved": true
     },
     "white bread": {
       "display": "White bread",
@@ -5132,8 +5017,22 @@
         "skillet",
         "the-neon-griddle"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 170933,
+      "name": "Spices, pepper, white",
+      "dataType": "SR Legacy",
+      "confidence": 0.5,
+      "per100g": {
+        "protein_g": 10.4,
+        "iron_mg": 14.3,
+        "sodium_mg": 5,
+        "fat_g": 2.12,
+        "carbs_g": 68.6,
+        "kcal": 296,
+        "calcium_mg": 265,
+        "potassium_mg": 73,
+        "fiber_g": 26.2
+      },
+      "resolved": true
     },
     "white wine": {
       "display": "white wine",
@@ -5143,8 +5042,23 @@
         "skillet",
         "virality-food-app"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2710689,
+      "name": "Wine, white",
+      "dataType": "Survey (FNDDS)",
+      "confidence": 0.5,
+      "per100g": {
+        "protein_g": 0.07,
+        "fat_g": 0,
+        "carbs_g": 2.6,
+        "kcal": 82,
+        "sugar_g": 0.96,
+        "fiber_g": 0,
+        "calcium_mg": 9,
+        "iron_mg": 0.27,
+        "potassium_mg": 71,
+        "sodium_mg": 5
+      },
+      "resolved": true
     },
     "white wine vinegar": {
       "display": "white wine vinegar",
@@ -5194,8 +5108,23 @@
         "taquiza-recipe-platform",
         "the-neon-griddle"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2620729,
+      "name": "WHOLE MILK",
+      "dataType": "Branded",
+      "confidence": 1.05,
+      "per100g": {
+        "protein_g": 3.33,
+        "fat_g": 3.33,
+        "carbs_g": 5,
+        "kcal": 62,
+        "sugar_g": 5,
+        "fiber_g": 0,
+        "calcium_mg": 104,
+        "iron_mg": 0,
+        "potassium_mg": 88,
+        "sodium_mg": 52
+      },
+      "resolved": true
     },
     "whole willow grouse": {
       "display": "whole willow grouse",
@@ -5231,8 +5160,23 @@
         "skillet",
         "virality-food-app"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2710005,
+      "name": "Yeast",
+      "dataType": "Survey (FNDDS)",
+      "confidence": 1.2,
+      "per100g": {
+        "protein_g": 40.44,
+        "fat_g": 7.61,
+        "carbs_g": 41.22,
+        "kcal": 325,
+        "sugar_g": 0,
+        "fiber_g": 26.9,
+        "calcium_mg": 30,
+        "iron_mg": 2.17,
+        "potassium_mg": 955,
+        "sodium_mg": 51
+      },
+      "resolved": true
     },
     "yellow peas": {
       "display": "Yellow peas",
@@ -5248,8 +5192,23 @@
         "norcook",
         "skillet"
       ],
-      "resolved": false,
-      "confidence": 0
+      "fdcId": 2406579,
+      "name": "YELLOW SPLIT PEAS",
+      "dataType": "Branded",
+      "confidence": 1.05,
+      "per100g": {
+        "protein_g": 20,
+        "fat_g": 0,
+        "carbs_g": 62.9,
+        "kcal": 257,
+        "sugar_g": 2.86,
+        "fiber_g": 22.9,
+        "calcium_mg": 0,
+        "iron_mg": 4.86,
+        "potassium_mg": 800,
+        "sodium_mg": 14
+      },
+      "resolved": true
     }
   }
 }

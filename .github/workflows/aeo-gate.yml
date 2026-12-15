@@ -1,0 +1,82 @@
+name: AEO Gate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: aeo-gate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  aeo-gate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11.9.0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python AEO dependencies
+        run: python3 -m pip install --no-cache-dir beautifulsoup4
+
+      - name: Install Node dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Verify security floor and FDC/content/recipe contracts
+        run: |
+          pnpm check:security-floor
+          pnpm check:content
+          pnpm check:recipes
+          node --test scripts/fdc-audit.test.mjs
+          pnpm check:images
+          pnpm check:visuals
+
+      - name: Typecheck and lint
+        run: |
+          pnpm typecheck
+          pnpm lint
+
+      - name: Build Next.js application
+        run: pnpm build
+
+      - name: Render published HTML and verify AX headers
+        run: node scripts/render-aeo-html.mjs
+
+      - name: Compile Markdown mirrors, llms.txt, and kv_upload.json
+        run: python3 scripts/compile_md_mirrors.py --config aeo.config.json --dist-dir dist-aeo
+
+      - name: Verify committed public/ mirrors byte parity and llms.txt < 4096 bytes
+        run: |
+          node scripts/sync-aeo-public.mjs --check
+          LLMS_BYTES=$(wc -c < dist-aeo/llms.txt)
+          echo "dist-aeo/llms.txt bytes: ${LLMS_BYTES}"
+          test "${LLMS_BYTES}" -lt 4096
+
+      - name: Run Master AEO Build Linter
+        run: python3 scripts/aeo_build_linter.py --config aeo.config.json --build-dir dist-aeo --mode master
+
+      - name: Upload kv_upload.json artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: aeo-kv-upload
+          path: dist/_aeo_kv/kv_upload.json
+          if-no-files-found: error

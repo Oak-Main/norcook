@@ -1,0 +1,827 @@
+{
+  "version": 2,
+  "master_checks": true,
+  "origin": "https://www.norcook.app",
+  "name": "Norcook",
+  "description": "Norwegian culinary archive of 77 regional and seasonal recipes across five regions, operated by Oak and Main Developers LLC with USDA FSIS, FDA Food Code, and USDA FDC benchmarks.",
+  "telemetry_mode": "zero-telemetry-essential-only",
+  "stale_blacklist": [
+    "Double cheeseburger (McDonalds)",
+    "REINDEER GINGERBREAD KIT",
+    "Cape Cod",
+    "Potato, hash brown, from fresh, with cheese",
+    "Crab salad made with imitation crab",
+    "PINCH OF GRINCH",
+    "Babyfood, apples with ham",
+    "1330 g",
+    "40,000 home cooks",
+    "4.9 out of 5 stars",
+    "Last reviewed"
+  ],
+  "canonical_facts": [
+    {
+      "id": "nc-norwegian-regional-culinary-pantry",
+      "value": "77 published recipes across five regional and baking collections",
+      "jurisdiction": "NO-US",
+      "applies_to": "Published Norcook Norwegian regional and seasonal recipe archive (Sápmi, Vestlandet, Sørlandet, Østlandet, Modern Viral Baking, Jul, Høst)",
+      "effective_on": "2026-12-14",
+      "verified_on": "2026-12-14",
+      "source_title": "Norcook Archive",
+      "source_url": "https://www.norcook.app/"
+    },
+    {
+      "id": "nc-usda-fsis-safe-temps",
+      "value": "145°F / 63°C + 3 min rest",
+      "jurisdiction": "US",
+      "applies_to": "USDA FSIS safe minimum internal cooking temperatures (145°F/63°C + 3 min rest whole cuts, 160°F/71°C ground game/meatballs, 165°F/74°C poultry & reheating, 145°F/63°C cooked finfish, <=40°F/4°C cold holding)",
+      "effective_on": "2026-12-14",
+      "verified_on": "2026-12-14",
+      "source_title": "USDA FSIS Safe Minimum Internal Temperature Chart",
+      "source_url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart"
+    },
+    {
+      "id": "nc-fda-food-code-parasite-freezing",
+      "value": "-20°C / -4°F for 7 days",
+      "jurisdiction": "US",
+      "applies_to": "FDA 2022 Food Code § 3-402.11 parasite destruction freezing standard for raw and home-cured gravlaks fish",
+      "effective_on": "2026-12-14",
+      "verified_on": "2026-12-14",
+      "source_title": "FDA 2022 Food Code §3-402.11 — Parasite Destruction",
+      "source_url": "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf"
+    },
+    {
+      "id": "nc-usda-fdc-verified-nutrition",
+      "value": "USDA FoodData Central",
+      "jurisdiction": "US",
+      "applies_to": "Audited per-100 g single-ingredient reference nutrition entries (96 of 408 catalog ingredients verified; unverified/mismatched omitted)",
+      "effective_on": "2026-12-14",
+      "verified_on": "2026-12-14",
+      "source_title": "USDA FoodData Central",
+      "source_url": "https://fdc.nal.usda.gov"
+    }
+  ],
+  "llms_routes": [
+    "/",
+    "/editorial-policy",
+    "/regions/sapmi",
+    "/regions/vestlandet",
+    "/regions/sorlandet",
+    "/regions/ostlandet",
+    "/regions/modern-viral",
+    "/seasons/jul",
+    "/seasons/host",
+    "/recipes/gravlaks",
+    "/recipes/farikal",
+    "/recipes/pinnekjott",
+    "/recipes/bidos",
+    "/recipes/finnbiff",
+    "/recipes/fiskesuppe",
+    "/recipes/skillingsboller",
+    "/recipes/kanelsnurrer",
+    "/recipes/multekrem"
+  ],
+  "llms_footer": "All 77 published Norcook Norwegian recipe Markdown mirrors are available at https://www.norcook.app/recipes/<slug>.md and indexed in https://www.norcook.app/sitemap.xml.",
+  "pages": [
+    {
+      "id": "index",
+      "path": "/",
+      "file": "index.html",
+      "title": "Norcook — Norway Through Food (77 Regional Recipes)",
+      "description": "A cultural guide to Norway through 77 regional and seasonal recipes across Sápmi, Vestlandet, Sørlandet, Østlandet, and Modern Viral Baking with USDA FSIS and FDA Food Code safety benchmarks.",
+      "fact_ids": [
+        "nc-norwegian-regional-culinary-pantry",
+        "nc-usda-fsis-safe-temps",
+        "nc-fda-food-code-parasite-freezing",
+        "nc-usda-fdc-verified-nutrition"
+      ]
+    },
+    {
+      "id": "editorial-policy",
+      "path": "/editorial-policy",
+      "file": "editorial-policy.html",
+      "title": "Editorial and Food-Safety Policy — Norcook",
+      "description": "Norcook sourcing, provenance, correction, and food-safety review standards across its 77-recipe Norwegian archive operated by Oak and Main Developers LLC.",
+      "fact_ids": [
+        "nc-norwegian-regional-culinary-pantry",
+        "nc-usda-fsis-safe-temps",
+        "nc-fda-food-code-parasite-freezing",
+        "nc-usda-fdc-verified-nutrition"
+      ]
+    },
+    {
+      "id": "regions-sapmi",
+      "path": "/regions/sapmi",
+      "file": "regions/sapmi.html",
+      "title": "Sápmi: Arctic Larders, Reindeer Herding and Smoke",
+      "description": "Sápmi as a food region: reindeer herding across eight seasons, smoke-cured suovas, gáhkku bread, cloudberries, and the Arctic larder.",
+      "fact_ids": [
+        "nc-norwegian-regional-culinary-pantry",
+        "nc-usda-fsis-safe-temps"
+      ]
+    },
+    {
+      "id": "regions-vestlandet",
+      "path": "/regions/vestlandet",
+      "file": "regions/vestlandet.html",
+      "title": "Vestlandet: The Preserving Kitchen of Norway's Fjords",
+      "description": "Klippfisk, tørrfisk, pinnekjøtt, gravlaks, and komle — how deep water, steep mountain farms, and Atlantic weather built a preserving cuisine on Norway's western fjords.",
+      "fact_ids": [
+        "nc-norwegian-regional-culinary-pantry",
+        "nc-fda-food-code-parasite-freezing"
+      ]
+    },
+    {
+      "id": "regions-sorlandet",
+      "path": "/regions/sorlandet",
+      "file": "regions/sorlandet.html",
+      "title": "Sørlandet: Shellfish, Skerries and White Towns",
+      "description": "Norway's southern coast: prawns, brown crab, lobster from the skerries, summer mackerel, sursild pickled herring, and baking from the white timber towns of Agder.",
+      "fact_ids": [
+        "nc-norwegian-regional-culinary-pantry",
+        "nc-usda-fsis-safe-temps"
+      ]
+    },
+    {
+      "id": "regions-ostlandet",
+      "path": "/regions/ostlandet",
+      "file": "regions/ostlandet.html",
+      "title": "Østlandet: The Larder East of the Mountains",
+      "description": "Norway's eastern valleys cook from grain, dairy, and forest — 16 inland recipes from rømmegrøt and lapskaus to rakfisk, ribbe, and the Christmas table.",
+      "fact_ids": [
+        "nc-norwegian-regional-culinary-pantry",
+        "nc-usda-fsis-safe-temps"
+      ]
+    },
+    {
+      "id": "regions-modern-viral",
+      "path": "/regions/modern-viral",
+      "file": "regions/modern-viral.html",
+      "title": "Modern Viral Baking: Cardamom, Butter and the Seven Sorts",
+      "description": "Skillingsboller, kanelsnurrer, skolebrød, lefse, and the Christmas seven sorts — 17 Norwegian bakes documented with metric weights and zero fabricated ratings.",
+      "fact_ids": [
+        "nc-norwegian-regional-culinary-pantry"
+      ]
+    },
+    {
+      "id": "seasons-jul",
+      "path": "/seasons/jul",
+      "file": "seasons/jul.html",
+      "title": "Norwegian Christmas Food: Ribbe, Pinnekjøtt and the Seven Sorts",
+      "description": "Norway's Christmas table by region: ribbe, pinnekjøtt, and lutefisk on julaften, the cured cold table, riskrem, and the seven sorts of Christmas biscuit.",
+      "fact_ids": [
+        "nc-norwegian-regional-culinary-pantry",
+        "nc-usda-fsis-safe-temps"
+      ]
+    },
+    {
+      "id": "seasons-host",
+      "path": "/seasons/host",
+      "file": "seasons/host.html",
+      "title": "Norwegian Autumn Food: Game, Berries and the Larder",
+      "description": "Høst is Norway's harvest season — ptarmigan and venison, cloudberries and chanterelles, autumn slaughter, cured meats, and the root-and-barley pot.",
+      "fact_ids": [
+        "nc-norwegian-regional-culinary-pantry",
+        "nc-usda-fsis-safe-temps"
+      ]
+    },
+    {
+      "id": "recipe-skillingsboller",
+      "path": "/recipes/skillingsboller",
+      "file": "recipes/skillingsboller.html",
+      "title": "Skillingsboller",
+      "description": "The Bergen cinnamon bun that broke the internet — an airy cardamom dough coiled around a molten butter-sugar core.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-fenalar",
+      "path": "/recipes/fenalar",
+      "file": "recipes/fenalar.html",
+      "title": "Fenalår",
+      "description": "Professionally salt-cured, air-dried leg of lamb from the far north — sliced paper-thin and served with crisp flatbread and juniper.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-gravlaks",
+      "path": "/recipes/gravlaks",
+      "file": "recipes/gravlaks.html",
+      "title": "Gravlaks",
+      "description": "Fjord salmon cured with dill, salt and sugar until silky and translucent, served with a sweet mustard sauce.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-fiskesuppe",
+      "path": "/recipes/fiskesuppe",
+      "file": "recipes/fiskesuppe.html",
+      "title": "Bergensk Fiskesuppe",
+      "description": "A velvety Bergen fish soup — sweet root vegetables, white fish and shellfish in a lightly soured cream broth.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-kjottkaker",
+      "path": "/recipes/kjottkaker",
+      "file": "recipes/kjottkaker.html",
+      "title": "Kjøttkaker",
+      "description": "Rustic Norwegian meat cakes in a glossy brown gravy, served with lingonberries, peas and buttery mash.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-kransekake",
+      "path": "/recipes/kransekake",
+      "file": "recipes/kransekake.html",
+      "title": "Kransekake",
+      "description": "The towering almond ring cake of celebration — chewy marzipan rings stacked and laced with royal icing.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-bidos",
+      "path": "/recipes/bidos",
+      "file": "recipes/bidos.html",
+      "title": "Bidos",
+      "description": "The Sami wedding stew — tender reindeer simmered with potatoes and carrots in a deeply savoury broth.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-finnbiff",
+      "path": "/recipes/finnbiff",
+      "file": "recipes/finnbiff.html",
+      "title": "Finnbiff",
+      "description": "Thinly shaved reindeer sautéed with mushrooms, finished with brown cheese and a splash of cream.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-reinsdyrstek",
+      "path": "/recipes/reinsdyrstek",
+      "file": "recipes/reinsdyrstek.html",
+      "title": "Reinsdyrstek",
+      "description": "Roast saddle of reindeer with a juniper-and-thyme crust, served with a glossy game sauce.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-multekrem",
+      "path": "/recipes/multekrem",
+      "file": "recipes/multekrem.html",
+      "title": "Multekrem",
+      "description": "Amber cloudberries — the gold of the tundra — folded through softly whipped, lightly sweetened cream.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-rokt-roye",
+      "path": "/recipes/rokt-roye",
+      "file": "recipes/rokt-roye.html",
+      "title": "Røkt Røye",
+      "description": "Arctic char cold-smoked over alderwood until silken and burnished, served with sour cream and dill.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-gahkku",
+      "path": "/recipes/gahkku",
+      "file": "recipes/gahkku.html",
+      "title": "Gáhkku",
+      "description": "Soft Sami hearth bread with a faint fennel warmth, torn hot and spread with thick butter.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-reinsdyrpolse",
+      "path": "/recipes/reinsdyrpolse",
+      "file": "recipes/reinsdyrpolse.html",
+      "title": "Reinsdyrpølse",
+      "description": "Cured, lightly smoked reindeer sausage — dense, wild and faintly sweet — sliced for the mountain table.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-blodklubb",
+      "path": "/recipes/blodklubb",
+      "file": "recipes/blodklubb.html",
+      "title": "Blodklubb",
+      "description": "Dense barley-and-blood dumplings, sliced and pan-fried in butter, served with syrup or bacon.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-fjellorret",
+      "path": "/recipes/fjellorret",
+      "file": "recipes/fjellorret.html",
+      "title": "Fjellørret",
+      "description": "Whole mountain trout crisped in brown butter with almonds, its flesh sweet from ice-cold water.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-suovas",
+      "path": "/recipes/suovas",
+      "file": "recipes/suovas.html",
+      "title": "Suovas",
+      "description": "Smoke-cured reindeer, thinly sliced and seared hot, wrapped in soft gáhkku bread with lingonberry.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-rypestek",
+      "path": "/recipes/rypestek",
+      "file": "recipes/rypestek.html",
+      "title": "Rypestek",
+      "description": "Roasted ptarmigan in a cream-and-game sauce, the leanest of northern birds turned rich and tender.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-kaffeost",
+      "path": "/recipes/kaffeost",
+      "file": "recipes/kaffeost.html",
+      "title": "Kaffeost",
+      "description": "Squeaky cubes of baked cheese dropped into strong, hot coffee — the north's beloved warming ritual.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-hjortestek",
+      "path": "/recipes/hjortestek",
+      "file": "recipes/hjortestek.html",
+      "title": "Hjortestek",
+      "description": "Roast wild venison larded and glazed, served with root-vegetable purée and a dark berry jus.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-kokt-torsk",
+      "path": "/recipes/kokt-torsk",
+      "file": "recipes/kokt-torsk.html",
+      "title": "Kokt Torsk",
+      "description": "Poached winter cod served the coastal way — with its roe, liver, boiled potatoes and melted butter.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-klippfisk",
+      "path": "/recipes/klippfisk",
+      "file": "recipes/klippfisk.html",
+      "title": "Klippfisk (Bacalao)",
+      "description": "Salt-cod stewed with tomatoes, potatoes, onions and olive oil — Norway's Iberian-inflected coastal classic.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-lutefisk",
+      "path": "/recipes/lutefisk",
+      "file": "recipes/lutefisk.html",
+      "title": "Lutefisk",
+      "description": "Lye-cured stockfish poached to a translucent, quivering jelly, served with bacon, peas and mustard.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-fiskeboller",
+      "path": "/recipes/fiskeboller",
+      "file": "recipes/fiskeboller.html",
+      "title": "Fiskeboller",
+      "description": "Feather-light poached fish balls in a silky white sauce, the tinned-pantry staple made from scratch.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-plukkfisk",
+      "path": "/recipes/plukkfisk",
+      "file": "recipes/plukkfisk.html",
+      "title": "Plukkfisk",
+      "description": "Leftover poached fish and potato, \"plucked\" into a creamy hash and browned, finished with crisp bacon.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-smalahove",
+      "path": "/recipes/smalahove",
+      "file": "recipes/smalahove.html",
+      "title": "Smalahove",
+      "description": "A whole salt-cured, smoked sheep's head steamed until tender — the fearless heritage dish of Voss.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-pinnekjott",
+      "path": "/recipes/pinnekjott",
+      "file": "recipes/pinnekjott.html",
+      "title": "Pinnekjøtt",
+      "description": "Salt-cured, dried lamb ribs steamed over birch sticks until falling from the bone — the western Christmas roast.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-raspeballer",
+      "path": "/recipes/raspeballer",
+      "file": "recipes/raspeballer.html",
+      "title": "Raspeballer (Komle)",
+      "description": "Dense potato dumplings simmered with salted meat, served with rutabaga, butter and crisp bacon.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-spekemat",
+      "path": "/recipes/spekemat",
+      "file": "recipes/spekemat.html",
+      "title": "Spekemat",
+      "description": "A platter of air-dried cured meats — lamb, ham and sausage — with scrambled egg, sour cream and flatbread.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-kveite",
+      "path": "/recipes/kveite",
+      "file": "recipes/kveite.html",
+      "title": "Grillet Kveite",
+      "description": "Thick halibut steaks grilled and glazed with brown butter, capers and lemon — pristine fjord fish.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-blaaskjell",
+      "path": "/recipes/blaaskjell",
+      "file": "recipes/blaaskjell.html",
+      "title": "Dampede Blåskjell",
+      "description": "Fjord-farmed blue mussels steamed open in white wine, leek and cream, served with grilled bread.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-torrfisk",
+      "path": "/recipes/torrfisk",
+      "file": "recipes/torrfisk.html",
+      "title": "Tørrfisk",
+      "description": "Wind-dried Lofoten stockfish — intensely savoury — soaked, gently poached and served with root purée.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-vossakorv",
+      "path": "/recipes/vossakorv",
+      "file": "recipes/vossakorv.html",
+      "title": "Vossakorv",
+      "description": "A dark, smoky Voss sausage of lamb and beef, simmered and sliced with potatoes and rutabaga mash.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-persetorsk",
+      "path": "/recipes/persetorsk",
+      "file": "recipes/persetorsk.html",
+      "title": "Persetorsk",
+      "description": "Lightly salted, pressed cod with a firm, silky bite, poached and served with bacon-butter and peas.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-reker",
+      "path": "/recipes/reker",
+      "file": "recipes/reker.html",
+      "title": "Reker på Brød",
+      "description": "Sweet, freshly boiled fjord shrimp piled on buttered bread with mayonnaise, dill and lemon.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-kokt-krabbe",
+      "path": "/recipes/kokt-krabbe",
+      "file": "recipes/kokt-krabbe.html",
+      "title": "Kokt Krabbe",
+      "description": "Whole boiled coastal crab, dressed simply and served with mayonnaise, lemon and crusty bread.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-sorlandshummer",
+      "path": "/recipes/sorlandshummer",
+      "file": "recipes/sorlandshummer.html",
+      "title": "Sørlandshummer",
+      "description": "Prized cold-water lobster, halved and grilled with herb butter — the jewel of the southern autumn.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-fiskegrateng",
+      "path": "/recipes/fiskegrateng",
+      "file": "recipes/fiskegrateng.html",
+      "title": "Fiskegrateng",
+      "description": "A comforting baked gratin of flaked fish and macaroni in béchamel, with a golden breadcrumb crust.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-sursild",
+      "path": "/recipes/sursild",
+      "file": "recipes/sursild.html",
+      "title": "Sursild",
+      "description": "Pickled herring in a bright sweet-sour brine with onion, bay and peppercorns — the koldtbord anchor.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-sildesalat",
+      "path": "/recipes/sildesalat",
+      "file": "recipes/sildesalat.html",
+      "title": "Sildesalat",
+      "description": "A jewel-toned salad of pickled herring, beetroot, apple and potato bound in a light soured cream.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-stekt-makrell",
+      "path": "/recipes/stekt-makrell",
+      "file": "recipes/stekt-makrell.html",
+      "title": "Stekt Makrell",
+      "description": "Pan-fried summer mackerel with its skin crisped golden, served with stewed rhubarb and sour cream.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-eplekake",
+      "path": "/recipes/eplekake",
+      "file": "recipes/eplekake.html",
+      "title": "Eplekake",
+      "description": "A moist southern apple cake spiced with cinnamon, its top set with tender fruit and a sugar crust.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-kokosboller",
+      "path": "/recipes/kokosboller",
+      "file": "recipes/kokosboller.html",
+      "title": "Kokosboller",
+      "description": "Airy meringue domes on a biscuit base, cloaked in dark chocolate and a snow of desiccated coconut.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-kavring",
+      "path": "/recipes/kavring",
+      "file": "recipes/kavring.html",
+      "title": "Kavring",
+      "description": "Twice-baked cardamom rusks, crisp and lightly sweet — the coastal coffee companion that keeps for weeks.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-blotkake",
+      "path": "/recipes/blotkake",
+      "file": "recipes/blotkake.html",
+      "title": "Bløtkake",
+      "description": "The celebration cake of Norway — soft sponge soaked in juice, layered with cream, custard and berries.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-fyrstekake",
+      "path": "/recipes/fyrstekake",
+      "file": "recipes/fyrstekake.html",
+      "title": "Fyrstekake",
+      "description": "The \"prince's cake\" — a short pastry shell filled with almond frangipane under a lattice top.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-verdens-beste",
+      "path": "/recipes/verdens-beste",
+      "file": "recipes/verdens-beste.html",
+      "title": "Verdens Beste",
+      "description": "Literally \"the world's best\" — meringue-topped sponge layered with vanilla cream and toasted almonds.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-farikal",
+      "path": "/recipes/farikal",
+      "file": "recipes/farikal.html",
+      "title": "Fårikål",
+      "description": "Norway's national dish — mutton and cabbage layered with whole peppercorns and slowly braised to tenderness.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-lapskaus",
+      "path": "/recipes/lapskaus",
+      "file": "recipes/lapskaus.html",
+      "title": "Lapskaus",
+      "description": "A thick, homely stew of meat and root vegetables cooked down until spoon-tender and deeply savoury.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-rakfisk",
+      "path": "/recipes/rakfisk",
+      "file": "recipes/rakfisk.html",
+      "title": "Rakfisk",
+      "description": "Valdres trout fermented for months to a soft, pungent intensity, served raw with onion, flatbread and sour cream.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-rommegrot",
+      "path": "/recipes/rommegrot",
+      "file": "recipes/rommegrot.html",
+      "title": "Rømmegrøt",
+      "description": "A rich sour-cream porridge with a butter well, dusted with cinnamon sugar — festival food of the valleys.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-sodd",
+      "path": "/recipes/sodd",
+      "file": "recipes/sodd.html",
+      "title": "Sodd",
+      "description": "A clear, elegant celebration soup of mutton and beef meatballs in a fragrant broth with root vegetables.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-medisterkaker",
+      "path": "/recipes/medisterkaker",
+      "file": "recipes/medisterkaker.html",
+      "title": "Medisterkaker",
+      "description": "Seasoned pork patties fried golden and simmered in gravy — a mainstay of the Christmas table.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-ribbe",
+      "path": "/recipes/ribbe",
+      "file": "recipes/ribbe.html",
+      "title": "Ribbe",
+      "description": "Slow-roast pork belly with shatteringly crisp crackling — the great Christmas Eve roast of the east.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-svinestek",
+      "path": "/recipes/svinestek",
+      "file": "recipes/svinestek.html",
+      "title": "Svinestek",
+      "description": "A classic Sunday roast of pork loin with crackling, brown gravy, and lingonberry on the side.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-blodpudding",
+      "path": "/recipes/blodpudding",
+      "file": "recipes/blodpudding.html",
+      "title": "Blodpudding",
+      "description": "Sliced blood pudding fried in butter until crisp-edged, served with lingonberry and bacon.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-betasuppe",
+      "path": "/recipes/betasuppe",
+      "file": "recipes/betasuppe.html",
+      "title": "Betasuppe",
+      "description": "A hearty barley soup thick with lamb, root vegetables and cabbage — a one-pot meal for cold days.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-surkal",
+      "path": "/recipes/surkal",
+      "file": "recipes/surkal.html",
+      "title": "Surkål",
+      "description": "Finely shredded cabbage braised with caraway, vinegar and a little sugar — the essential Christmas side.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-tilslorte-bondepiker",
+      "path": "/recipes/tilslorte-bondepiker",
+      "file": "recipes/tilslorte-bondepiker.html",
+      "title": "Tilslørte Bondepiker",
+      "description": "\"Veiled farm girls\" — layers of apple compote, buttery breadcrumbs and whipped cream in a glass.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-riskrem",
+      "path": "/recipes/riskrem",
+      "file": "recipes/riskrem.html",
+      "title": "Riskrem",
+      "description": "Cold rice pudding folded with whipped cream and vanilla, crowned with a glossy red berry sauce.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-ertesuppe",
+      "path": "/recipes/ertesuppe",
+      "file": "recipes/ertesuppe.html",
+      "title": "Ertesuppe",
+      "description": "A thick yellow pea soup simmered with smoked pork hock, carrot and thyme — winter in a bowl.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-kjottsuppe",
+      "path": "/recipes/kjottsuppe",
+      "file": "recipes/kjottsuppe.html",
+      "title": "Kjøttsuppe",
+      "description": "A clear, wholesome meat soup with tender lamb or beef, barley and a garden of root vegetables.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-kanelsnurrer",
+      "path": "/recipes/kanelsnurrer",
+      "file": "recipes/kanelsnurrer.html",
+      "title": "Kanelsnurrer",
+      "description": "Knotted cinnamon buns with a cardamom crumb — the twisted sibling of the skillingsbolle that rules cafés.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-kardemommeboller",
+      "path": "/recipes/kardemommeboller",
+      "file": "recipes/kardemommeboller.html",
+      "title": "Kardemommeboller",
+      "description": "Pure cardamom knots — fragrant, feather-light and glazed — the bake that defines new Nordic baking.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-skolebrod",
+      "path": "/recipes/skolebrod",
+      "file": "recipes/skolebrod.html",
+      "title": "Skolebrød",
+      "description": "Custard-filled cardamom buns topped with white glaze and toasted coconut — the \"school bread\" classic.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-solskinnsboller",
+      "path": "/recipes/solskinnsboller",
+      "file": "recipes/solskinnsboller.html",
+      "title": "Solskinnsboller",
+      "description": "Golden \"sunshine buns\" with a glossy custard centre, glazed and bright — pure Nordic bakery comfort.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-hveteboller",
+      "path": "/recipes/hveteboller",
+      "file": "recipes/hveteboller.html",
+      "title": "Hveteboller",
+      "description": "Simple sweet cardamom buns studded with pearl sugar or raisins — the plain bun everyone grows up on.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-julekake",
+      "path": "/recipes/julekake",
+      "file": "recipes/julekake.html",
+      "title": "Julekake",
+      "description": "A cardamom-scented Christmas bread studded with raisins and candied peel, sliced and spread with butter.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-lefse",
+      "path": "/recipes/lefse",
+      "file": "recipes/lefse.html",
+      "title": "Lefse",
+      "description": "Soft potato flatbread rolled thin and griddled, spread with butter, sugar and cinnamon and folded.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-krumkake",
+      "path": "/recipes/krumkake",
+      "file": "recipes/krumkake.html",
+      "title": "Krumkaker",
+      "description": "Crisp, patterned wafer cookies rolled into cones on a wooden form — often filled with whipped cream.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-goro",
+      "path": "/recipes/goro",
+      "file": "recipes/goro.html",
+      "title": "Goro",
+      "description": "A delicate cardamom-and-cream wafer, pressed with a decorative iron into elegant rectangles.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-sandkaker",
+      "path": "/recipes/sandkaker",
+      "file": "recipes/sandkaker.html",
+      "title": "Sandkaker",
+      "description": "Buttery almond tart shells pressed into fluted moulds and baked until sandy-crisp and golden.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-berlinerkranser",
+      "path": "/recipes/berlinerkranser",
+      "file": "recipes/berlinerkranser.html",
+      "title": "Berlinerkranser",
+      "description": "Delicate wreath cookies of cooked-yolk dough, tied in a knot and finished with pearl sugar.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-serinakaker",
+      "path": "/recipes/serinakaker",
+      "file": "recipes/serinakaker.html",
+      "title": "Serinakaker",
+      "description": "Crumbly vanilla butter cookies brushed with egg and pearl sugar, pressed with a fork before baking.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-fattigmann",
+      "path": "/recipes/fattigmann",
+      "file": "recipes/fattigmann.html",
+      "title": "Fattigmann",
+      "description": "Cardamom-and-cognac dough cut into diamonds, knotted and deep-fried, dusted with icing sugar.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-smultringer",
+      "path": "/recipes/smultringer",
+      "file": "recipes/smultringer.html",
+      "title": "Smultringer",
+      "description": "Old-fashioned cardamom doughnuts fried until golden — cakey, lightly spiced and dusted with sugar.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-vafler",
+      "path": "/recipes/vafler",
+      "file": "recipes/vafler.html",
+      "title": "Vafler",
+      "description": "Heart-shaped cardamom waffles served soft, with sour cream, brown cheese or strawberry jam.",
+      "fact_ids": []
+    },
+    {
+      "id": "recipe-pepperkaker",
+      "path": "/recipes/pepperkaker",
+      "file": "recipes/pepperkaker.html",
+      "title": "Pepperkaker",
+      "description": "Wafer-thin, deeply spiced gingerbread snapped from festive shapes — the crispest scent of Christmas.",
+      "fact_ids": []
+    }
+  ],
+  "fanout_queries": [
+    {
+      "query": "How do Norwegian pantry staples like brunost, skrei cod, rye/barley flours, and sour cream (romme) differ across traditional dishes?",
+      "page_id": "index"
+    },
+    {
+      "query": "What USDA FSIS cooking temperatures and FDA Food Code freezing standards apply to Norwegian reindeer, venison, fish, and gravlaks?",
+      "page_id": "index"
+    }
+  ],
+  "vector_targets": [
+    {
+      "path": "/",
+      "file": "index.html",
+      "section_id": "norwegian-culinary-regions-preservation-and-safety",
+      "centroid_min": 0.65,
+      "query_min": 0.72,
+      "queries": [
+        "How do Norwegian pantry staples like brunost, skrei cod, rye/barley flours, and sour cream (romme) differ across traditional dishes?",
+        "What USDA FSIS cooking temperatures and FDA Food Code freezing standards apply to Norwegian reindeer, venison, fish, and gravlaks?"
+      ]
+    }
+  ]
+}
