@@ -11,7 +11,7 @@ export const AEO_LAST_UPDATED = '2026-12-14'
 
 export const NORCOOK_PUBLISHER = {
   legalName: 'Oak and Main Developers LLC',
-  mailingAddress: '2108 N St., Sacramento, CA 95816',
+  mailingAddress: '1223 Cleveland Ave, Suite 200, San Diego, CA 92103',
   operatingState: 'California, United States',
   origin: SITE_URL,
 } as const

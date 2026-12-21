@@ -92,7 +92,7 @@ const CONFIGURED_LEGAL_OPERATOR: PublicLegalOperator | null = null
  */
 const CONFIGURED_BUSINESS_IDENTITY: PublicBusinessIdentity | null = {
   legalName: 'Oak and Main Developers LLC',
-  mailingAddress: '2108 N St., Sacramento, CA 95816',
+  mailingAddress: '1223 Cleveland Ave, Suite 200, San Diego, CA 92103',
   operatingState: 'California, United States',
 }
 

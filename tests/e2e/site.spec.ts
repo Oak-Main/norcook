@@ -439,7 +439,7 @@ test('keeps governance, privacy, and safety claims fail-closed by default', asyn
   ).toBeVisible()
   await expect(page.getByText('Oak and Main Developers LLC', { exact: true })).toBeVisible()
   await expect(
-    page.getByText('2108 N St., Sacramento, CA 95816', { exact: true }),
+    page.getByText('1223 Cleveland Ave, Suite 200, San Diego, CA 92103', { exact: true }),
   ).toBeVisible()
   await expect(
     page.getByText('working privacy contact, and data-rights request procedure'),
