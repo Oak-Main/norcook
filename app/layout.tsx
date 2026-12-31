@@ -104,6 +104,10 @@ export default function RootLayout({
       className="bg-background"
       suppressHydrationWarning
     >
+      <head>
+        <meta name="indexnow-key" content="cc2f50643f5c959fc590b5d05e648155" />
+        <link rel="alternate" type="application/json" href="/data/page-facts.json" />
+      </head>
       <body className="font-sans antialiased">
         <Script id="theme-bootstrap" strategy="beforeInteractive">
           {themeScript}

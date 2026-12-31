@@ -1,0 +1,55 @@
+name: Symbiotic AEO + GEO Lint
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: symbiotic-check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  symbiotic-lint:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install pnpm
+        run: npm install --global "$(node -p "require('./package.json').packageManager.split('+')[0]")"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build Next.js application
+        run: pnpm build
+
+      - name: Render static HTML snapshot into dist-aeo
+        run: node scripts/render-aeo-html.mjs
+
+      - name: Capture PR diff
+        run: git diff origin/main...HEAD > /tmp/caller-pr.diff
+
+      - name: Run Symbiotic AEO + GEO Linter
+        run: |
+          node scripts/aeo-geo-lint.mjs \
+            --workspace-dir . \
+            --dist-dir dist-aeo \
+            --domain-id dom_norcook \
+            --canonical-origin https://www.norcook.app \
+            --vertical CULINARY_RECIPE \
+            --layout-lock-status STANDARD \
+            --diff-file /tmp/caller-pr.diff \
+            --report-out /tmp/aeo-geo-lint-report.json

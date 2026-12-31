@@ -153,6 +153,27 @@ async function main() {
     }
     console.log(`RENDERED ${pages.length} published pages into dist-aeo/ and verified Link + Vary headers`)
 
+    // Snapshot discovery & symbiotic GEO endpoints into dist-aeo/ for CI linters
+    for (const staticRoute of [
+      { urlPath: '/robots.txt', relOut: 'robots.txt', required: true },
+      { urlPath: '/sitemap.xml', relOut: 'sitemap.xml', required: true },
+      {
+        urlPath: '/cc2f50643f5c959fc590b5d05e648155.txt',
+        relOut: 'cc2f50643f5c959fc590b5d05e648155.txt',
+        required: true,
+      },
+      { urlPath: '/data/page-facts.json', relOut: 'data/page-facts.json', required: false },
+    ]) {
+      const staticRes = await fetchText(`${base}${staticRoute.urlPath}`)
+      if (staticRes.status === 200) {
+        const outPath = join(distDir, staticRoute.relOut)
+        mkdirSync(dirname(outPath), { recursive: true })
+        writeFileSync(outPath, staticRes.text, 'utf8')
+      } else if (staticRoute.required) {
+        throw new Error(`Expected HTTP 200 for ${staticRoute.urlPath}, got ${staticRes.status}`)
+      }
+    }
+
     // Verify q=0 fallback returns 200 text/html across key routes
     for (const route of ['/', '/editorial-policy', '/regions/vestlandet', '/seasons/jul', '/recipes/gravlaks']) {
       for (const acceptHeader of [

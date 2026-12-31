@@ -6,7 +6,11 @@ import {
   NorwegianCulinaryTraditionsSection,
   WhenToUseNorcookSection,
 } from '@/components/aeo-sections'
-import { AEO_LAST_UPDATED, NORCOOK_PUBLISHER } from '@/lib/aeo-data'
+import {
+  AEO_LAST_UPDATED,
+  AEO_PRIMARY_SOURCES,
+  NORCOOK_PUBLISHER,
+} from '@/lib/aeo-data'
 import { TOTAL_RECIPES } from '@/lib/recipe-taxonomy'
 import { absoluteUrl } from '@/lib/site'
 import {
@@ -27,6 +31,12 @@ export default function EditorialPolicyPage() {
     qualifiedFoodSafetyReviews.flatMap((review) => review.recipeSlugs),
   ).size
 
+  const policyCitations = [
+    AEO_PRIMARY_SOURCES.usdaFsisTemps.url,
+    AEO_PRIMARY_SOURCES.fdaFoodCode.url,
+    AEO_PRIMARY_SOURCES.usdaFdc.url,
+  ]
+
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -44,8 +54,18 @@ export default function EditorialPolicyPage() {
         description:
           'Norcook sourcing, correction, and food-safety review standards for its 77-recipe Norwegian archive.',
         dateModified: AEO_LAST_UPDATED,
+        citation: policyCitations,
         inLanguage: 'en',
         publisher: { '@id': absoluteUrl('/#organization') },
+      },
+      {
+        '@type': 'DefinedTermSet',
+        '@id': absoluteUrl('/editorial-policy#standards'),
+        url: absoluteUrl('/editorial-policy'),
+        name: 'Norcook Editorial and Food-Safety Reference Standards',
+        dateModified: AEO_LAST_UPDATED,
+        citation: policyCitations,
+        isPartOf: { '@id': absoluteUrl('/editorial-policy#webpage') },
       },
     ],
   }

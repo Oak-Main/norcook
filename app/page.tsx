@@ -12,6 +12,7 @@ import {
 } from '@/components/aeo-sections'
 import {
   AEO_LAST_UPDATED,
+  AEO_PRIMARY_SOURCES,
   NORCOOK_PUBLISHER,
   NORWEGIAN_FAQ_ITEMS,
 } from '@/lib/aeo-data'
@@ -23,6 +24,12 @@ import { absoluteUrl, SITE_DESCRIPTION, SITE_NAME } from '@/lib/site'
 // describe that visible preview, not all 77 cards that appear only after a
 // reader asks the client-side index to reveal more.
 const HOMEPAGE_RECIPE_PREVIEW = RECIPES.slice(0, 12)
+
+const SYMBIOTIC_CITATIONS = [
+  AEO_PRIMARY_SOURCES.usdaFsisTemps.url,
+  AEO_PRIMARY_SOURCES.fdaFoodCode.url,
+  AEO_PRIMARY_SOURCES.usdaFdc.url,
+]
 
 const homepageJsonLd = {
   '@context': 'https://schema.org',
@@ -40,6 +47,8 @@ const homepageJsonLd = {
       name: SITE_NAME,
       description: SITE_DESCRIPTION,
       inLanguage: 'en',
+      dateModified: AEO_LAST_UPDATED,
+      citation: SYMBIOTIC_CITATIONS,
       publisher: { '@id': absoluteUrl('/#organization') },
     },
     {
@@ -49,6 +58,8 @@ const homepageJsonLd = {
       name: 'Norcook recipe preview',
       description:
         'The twelve recipes initially visible in Norcook’s Norwegian food archive.',
+      dateModified: AEO_LAST_UPDATED,
+      citation: SYMBIOTIC_CITATIONS,
       isPartOf: { '@id': absoluteUrl('/#website') },
       mainEntity: {
         '@type': 'ItemList',
@@ -62,9 +73,26 @@ const homepageJsonLd = {
       },
     },
     {
+      '@type': 'ItemList',
+      '@id': absoluteUrl('/#culinary-archive'),
+      url: absoluteUrl('/'),
+      name: 'Norcook Norwegian regional recipe preview',
+      dateModified: AEO_LAST_UPDATED,
+      citation: SYMBIOTIC_CITATIONS,
+      isPartOf: { '@id': absoluteUrl('/#website') },
+      numberOfItems: HOMEPAGE_RECIPE_PREVIEW.length,
+      itemListElement: HOMEPAGE_RECIPE_PREVIEW.map((recipe, position) => ({
+        '@type': 'ListItem',
+        position: position + 1,
+        name: recipe.name,
+        url: absoluteUrl(`/recipes/${recipe.slug}`),
+      })),
+    },
+    {
       '@type': 'FAQPage',
       '@id': absoluteUrl('/#faq'),
       url: absoluteUrl('/'),
+      dateModified: AEO_LAST_UPDATED,
       isPartOf: { '@id': absoluteUrl('/#website') },
       mainEntity: NORWEGIAN_FAQ_ITEMS.map((item) => ({
         '@type': 'Question',
