@@ -18,7 +18,11 @@ import {
 import { absoluteUrl, CONTENT_REVIEW_DATE } from '@/lib/site'
 import { recipeSeoDescription, recipeSeoTitle } from '@/lib/seo'
 import { TOTAL_RECIPES } from '@/lib/recipe-taxonomy'
-import { AEO_LAST_UPDATED, NORCOOK_PUBLISHER } from '@/lib/aeo-data'
+import {
+  AEO_LAST_UPDATED,
+  AEO_PRIMARY_SOURCES,
+  NORCOOK_PUBLISHER,
+} from '@/lib/aeo-data'
 import { SiteHeader } from '@/components/site-header'
 import { PILOT_HERO, PILOT_SLUG, pilotDescription, pilotJsonld, renderPilotArticle } from '@/lib/packet-pilot'
 import { PacketPrintHandler } from '@/components/packet-print'
@@ -224,7 +228,12 @@ export default async function RecipePage({
     mainEntityOfPage: {
       '@type': 'WebPage',
       '@id': absoluteUrl(`/recipes/${recipe.slug}`),
+      dateModified: contentModifiedOn ?? AEO_LAST_UPDATED,
     },
+    citation: [
+      AEO_PRIMARY_SOURCES.usdaFsisTemps.url,
+      AEO_PRIMARY_SOURCES.usdaFdc.url,
+    ],
     recipeCategory: region?.name,
     // The template deliberately has no default author, publication date,
     // yield, split times, or nutrition. Those fields appear only when an

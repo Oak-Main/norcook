@@ -14,6 +14,12 @@
 import packetJson from '../content/packets/kanelsnurrer.json'
 import { packetVisualMarkup } from './recipe-visual-markup'
 
+const PILOT_LAST_UPDATED = '2026-12-14'
+const PILOT_CITATIONS = [
+  'https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart',
+  'https://fdc.nal.usda.gov',
+]
+
 export const PILOT_SLUG = 'kanelsnurrer'
 export const PILOT_HERO = '/assets/img/norcook-kanelsnurrer-hero-20261030.webp' // 1200 × 800
 
@@ -30,11 +36,19 @@ const p = packetJson as unknown as Packet
 
 export function pilotJsonld(): Record<string, unknown> {
   const ld = { ...p.jsonld }
+  ld['@id'] = `${ORIGIN}/recipes/${PILOT_SLUG}#recipe`
+  ld.url = `${ORIGIN}/recipes/${PILOT_SLUG}`
   ld.image = [ORIGIN + PILOT_HERO]
   // Nothing visible to match — never ship crowd data.
   delete ld.aggregateRating
   // The shared governance record has no approved public author yet.
   delete ld.author
+  if (!ld.citation) {
+    ld.citation = PILOT_CITATIONS
+  }
+  if (!ld.dateModified) {
+    ld.dateModified = PILOT_LAST_UPDATED
+  }
   return ld
 }
 

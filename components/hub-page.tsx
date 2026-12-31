@@ -4,7 +4,11 @@ import type { Hub } from '@/lib/hubs'
 import type { Recipe } from '@/lib/recipes'
 import { absoluteUrl } from '@/lib/site'
 import { TOTAL_RECIPES } from '@/lib/recipe-taxonomy'
-import { AEO_LAST_UPDATED, NORCOOK_PUBLISHER } from '@/lib/aeo-data'
+import {
+  AEO_LAST_UPDATED,
+  AEO_PRIMARY_SOURCES,
+  NORCOOK_PUBLISHER,
+} from '@/lib/aeo-data'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { RecipeCard } from '@/components/recipe-card'
@@ -84,10 +88,16 @@ export function HubPage({
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
+    '@id': absoluteUrl(`${path}#collection`),
     name: hub.title,
     description: hub.metaDescription,
     url: absoluteUrl(path),
     dateModified: hub.checkedOn,
+    citation: [
+      AEO_PRIMARY_SOURCES.usdaFsisTemps.url,
+      AEO_PRIMARY_SOURCES.fdaFoodCode.url,
+      AEO_PRIMARY_SOURCES.usdaFdc.url,
+    ],
     publisher: {
       '@type': 'Organization',
       name: NORCOOK_PUBLISHER.legalName,

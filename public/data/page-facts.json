@@ -1,0 +1,1486 @@
+{
+  "schema_version": "1.0.0",
+  "domain_id": "dom_norcook",
+  "canonical_origin": "https://www.norcook.app",
+  "indexnow_key": "cc2f50643f5c959fc590b5d05e648155",
+  "generated_at_utc": "2026-12-14",
+  "pages": [
+    {
+      "page_url": "https://www.norcook.app/editorial-policy",
+      "route": "/editorial-policy",
+      "title": "Editorial and Food-Safety Policy — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) is a 77-recipe Norwegian culinary archive operated by Oak and Main Developers LLC. This policy sets out Norcook’s fail-closed governance posture, safety-sensitive seafood and curing callouts referencing USDA FSIS and FDA Food Code § 3-402.11, audited USDA FoodData Central ingredient lookups, and prohibition on fabricated ratings or invented author bylines.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "750936623ae5e6c66c305d3015e41877210cd6f7db20b7e0582a95b1cde9cdfc",
+      "jsonld_graph_sha256": "28ea6f2253f1f0534b218da5abdc151635e07d6b49eeb3fd8ad1a609385640bb"
+    },
+    {
+      "page_url": "https://www.norcook.app/",
+      "route": "/",
+      "title": "Norcook — Norway Through Food",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) is a 77 -recipe Norwegian culinary archive operated by Oak and Main Developers LLC , documenting regional and seasonal cooking across Sápmi, Vestlandet, Sørlandet, Østlandet, and Modern Viral Baking using metric weights, explicit source provenance, USDA FSIS and FDA Food Code safety benchmarks, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "808c9fe07bb272fbcc44cdeedb5b606045a55650ffee13397ae187cdab2f6d8c",
+      "jsonld_graph_sha256": "a41192f9831759e30bd619da4bea1dbb99edb1b63a3c3386a4baf20550e61489"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/berlinerkranser",
+      "route": "/recipes/berlinerkranser",
+      "title": "Berlinerkranser Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Berlinerkranser in the Modern Viral Baking (New Wave) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 1 hr 20 min , advanced difficulty, 6 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "aaaf6cd1f744a3251a71611dac060a42b71b1023c9aaf401a6718d1c045b9178",
+      "jsonld_graph_sha256": "ba70583f21d05cab763ac94e6508e7c673107bd8f2370b3060169c15c8290a2a"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/betasuppe",
+      "route": "/recipes/betasuppe",
+      "title": "Betasuppe Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Betasuppe in the Østlandet (Eastern Valleys) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 2 hr , easy difficulty, 8 metric ingredient lines, 4 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "1ea8587561ff7090b9a969b6a8aa422caa0cf940610fa5bd59debd157321b0b1",
+      "jsonld_graph_sha256": "f2d523227221dd7a9fe9975a58228d511ea0bf20914ca3b6b1a411cd3f014582"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/bidos",
+      "route": "/recipes/bidos",
+      "title": "Bidos Recipe — Norwegian Reindeer Stew — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Bidos in the Sápmi (The North) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 2 hr 30 min , moderate difficulty, 8 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "c54b8c80a4c431416317bbaa652bd0b9ddf5c13c5bdb96ae0c14bb54e53954f6",
+      "jsonld_graph_sha256": "56a51a9745a75e34f393368635ac716dd0cf75a51a7a51b94ef75474d74059fe"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/blaaskjell",
+      "route": "/recipes/blaaskjell",
+      "title": "Dampede Blåskjell Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Dampede Blåskjell in the Vestlandet (Western Fjords) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 25 min , easy difficulty, 8 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "2751034db7379ef96a4825aa9b29ff4a322212caf84e030c5ca81ef3da8db66e",
+      "jsonld_graph_sha256": "4e31f9d5cef5e333bc277df4200217ffdde3656da093782a0b565f6d2f544c88"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/blodklubb",
+      "route": "/recipes/blodklubb",
+      "title": "Blodklubb Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Blodklubb in the Sápmi (The North) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 2 hr , moderate difficulty, 7 metric ingredient lines, 6 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "1973fc20848163cc7645c1a99f0e4dafe15bb7702e0412a7ba27f2f4a7b3ff18",
+      "jsonld_graph_sha256": "8de09df1d59cdcfd934115810b95187e5d22f371ebb32e7904f4e69962441059"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/blodpudding",
+      "route": "/recipes/blodpudding",
+      "title": "Blodpudding Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Blodpudding in the Østlandet (Eastern Valleys) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 45 min , moderate difficulty, 8 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "036872cf26a81a302e49340ba2f4cb01297a16f1918efa90d318dbeb0434af75",
+      "jsonld_graph_sha256": "0a655a31db6d206751bac231b91fe8b06f0bcb0949a429bd3c81f1813ffb30d6"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/blotkake",
+      "route": "/recipes/blotkake",
+      "title": "Bløtkake Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Bløtkake in the Sørlandet (Southern Coast) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 1 hr 30 min , moderate difficulty, 6 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "a9aea5826f9ec0f6fdb081943a5ab04e5efcc2c6526550b20502338bf268aa56",
+      "jsonld_graph_sha256": "7f2a3588f689337b5bcc311ea05458c727268b10df01a52dd96c1464d26105ff"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/eplekake",
+      "route": "/recipes/eplekake",
+      "title": "Eplekake Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-10-30",
+      "answer_lead": "Norcook (www.norcook.app) documents Eplekake in the Sørlandet (Southern Coast) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 1 hr 5 min , easy difficulty, 8 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "084ff32b04d72dba4ded318f5082cf6a8f1d82c12ee6a90a46947f991a5a294d",
+      "jsonld_graph_sha256": "f3c295fa2f99c1631cfceb90256603b8c2f1915354e6c627e46777103651dc29"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/ertesuppe",
+      "route": "/recipes/ertesuppe",
+      "title": "Ertesuppe Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Ertesuppe in the Østlandet (Eastern Valleys) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 2 hr 15 min , easy difficulty, 8 metric ingredient lines, 6 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "4dff807a9ae9044b96a9eb25f94c3d8567b04d5ae14fb9a05611c2d13423d6f0",
+      "jsonld_graph_sha256": "440abf7d7e98702092b1e870a3b8f0a47115674b6ffcb5699e09a9fa82ae8442"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/farikal",
+      "route": "/recipes/farikal",
+      "title": "Fårikål Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Fårikål in the Østlandet (Eastern Valleys) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 2 hr 30 min , easy difficulty, 7 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "65565afefb4c83f1628f682027f7c6117390f3e1f9ec70edc3e4011732942bf8",
+      "jsonld_graph_sha256": "e7d13dd56f0f0f1e440ae5d9bcf2bb749a7f0fc154f4aba4bbec9ebd629e05b2"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/fattigmann",
+      "route": "/recipes/fattigmann",
+      "title": "Fattigmann Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Fattigmann in the Modern Viral Baking (New Wave) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 1 hr 30 min , advanced difficulty, 7 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "3d9590f30b961c747598b46807b7da7c711c9b27dd9b17a5a0b8fa99ea09b567",
+      "jsonld_graph_sha256": "0d6b9466a69e620def1ed9957652b42f6e84ddce4fb095de18b45d9b2c9751ff"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/fenalar",
+      "route": "/recipes/fenalar",
+      "title": "Fenalår — Norwegian Cured Leg of Lamb — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-07-21",
+      "answer_lead": "Norcook (www.norcook.app) documents Fenalår in the Sápmi (The North) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 20 min , easy difficulty, 4 metric ingredient lines, 4 preparation steps). Because this page covers home curing, follow the food-safety safeguards and linked public-health authorities below.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.cdc.gov/botulism/prevention/",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "e72c766df28b549bffc289abed8e240dc551b0da2372ef2009a228126ba9cbef",
+      "jsonld_graph_sha256": "c82b8bdf9fe38403ccd8a02bb486dce3b7651d543e942895245e4e54adb45c6b"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/finnbiff",
+      "route": "/recipes/finnbiff",
+      "title": "Finnbiff Recipe — Norwegian Reindeer Stew — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Finnbiff in the Sápmi (The North) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 45 min , easy difficulty, 9 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "c5ff1b62c38a25bf7a4c2f7856ca0a240402cc9c2a4321320ee3fe7c1e080903",
+      "jsonld_graph_sha256": "162ceb486c9fb63534371052c3800b74c1d5c02a1bc283daacdd72d89baca13e"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/fiskeboller",
+      "route": "/recipes/fiskeboller",
+      "title": "Fiskeboller Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Fiskeboller in the Vestlandet (Western Fjords) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 50 min , moderate difficulty, 7 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "849d5dbefb0ff270d5cb2676e5377291cce4cc69819123670824141fc72cf173",
+      "jsonld_graph_sha256": "f50a9829a4e5e881f1de7b207b6c3d1057f431d0b10dad453193798dbb900e47"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/fiskegrateng",
+      "route": "/recipes/fiskegrateng",
+      "title": "Fiskegrateng Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Fiskegrateng in the Sørlandet (Southern Coast) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 1 hr , easy difficulty, 7 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "9c0747fa235cbd107e3b96f082422c164c129e0e9ee4a9a9bbe5550e17b8bd1a",
+      "jsonld_graph_sha256": "f30a828b917d632a218ae846e4695871b777c872dcc2800224548f3b8aaf4f24"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/fiskesuppe",
+      "route": "/recipes/fiskesuppe",
+      "title": "Bergensk Fiskesuppe — Norwegian Fish Soup — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Bergensk Fiskesuppe in the Vestlandet (Western Fjords) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 55 min , moderate difficulty, 8 metric ingredient lines, 4 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "7b5d6be590de5b646f900924613d5e8792707143585aba8802605aa5dd9ad668",
+      "jsonld_graph_sha256": "e7a79f788b28c8101bac6173b8b22d7ff293e955ddabe2e8f8e8a4251f36d6d3"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/fjellorret",
+      "route": "/recipes/fjellorret",
+      "title": "Fjellørret Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Fjellørret in the Sápmi (The North) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 30 min , easy difficulty, 6 metric ingredient lines, 4 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "62514c97eccd895dd9f38770c98e276037458950a417a3783277c07e348c1b7d",
+      "jsonld_graph_sha256": "ad7f1534aaf30f4c828f073c263b760269746453ba96df87eb21175684db76d1"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/fyrstekake",
+      "route": "/recipes/fyrstekake",
+      "title": "Fyrstekake Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Fyrstekake in the Sørlandet (Southern Coast) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 1 hr 20 min , moderate difficulty, 7 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "9a8a73ba16d25aacab5cb173f1668cb6b6ddcf3b92400dc4d80e569f71b9c1a5",
+      "jsonld_graph_sha256": "baaf894a74c5bfbb37838d6a79b427f52886ffc0b741d89fd12583a19aec56ea"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/gahkku",
+      "route": "/recipes/gahkku",
+      "title": "Gáhkku Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Gáhkku in the Sápmi (The North) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 1 hr 20 min , easy difficulty, 8 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "6d640335d4176f33adff9ec2f9fefa3fee699ab10801eb175d2e0019c24ce81f",
+      "jsonld_graph_sha256": "37def3d527795272fee4bba6651319389bdcdd01edc2675a44a7bcf3ba2db0e2"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/goro",
+      "route": "/recipes/goro",
+      "title": "Goro Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Goro in the Modern Viral Baking (New Wave) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 1 hr 15 min , advanced difficulty, 7 metric ingredient lines, 4 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "597ce4935985e15d2c004a0a9df7ae3dbae94cb7ae555eb89e1ccb8c6c01fba1",
+      "jsonld_graph_sha256": "5bbd25b0ea855febf9a73bf5233d50eb72e38f2f284713698e8f33004fd2fcef"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/gravlaks",
+      "route": "/recipes/gravlaks",
+      "title": "Gravlaks Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-07-21",
+      "answer_lead": "Norcook (www.norcook.app) documents Gravlaks in the Vestlandet (Western Fjords) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 48 hr cure , easy difficulty, 6 metric ingredient lines, 4 preparation steps). Because this page covers raw cured fish, follow the food-safety safeguards and linked public-health authorities below.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat",
+        "https://www.foodsafety.gov/people-at-risk"
+      ],
+      "substantive_body_sha256": "f8e7d1d9386bc62b957454c60de75f708e0f60b68eba363972bd8741740d9c61",
+      "jsonld_graph_sha256": "839499ca6e65858cbf151a2f8a11bc0e40069944b86da2c19b58fbc717789431"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/hjortestek",
+      "route": "/recipes/hjortestek",
+      "title": "Hjortestek Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Hjortestek in the Sápmi (The North) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 2 hr , advanced difficulty, 7 metric ingredient lines, 6 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "5457f9f67172d914a55e88096a3477b250dee408d48e8cca81b726eaa6a3b8d3",
+      "jsonld_graph_sha256": "5543913ee4512d0fb1ac42a74328d02ef3b4c480fdf31ce4f1b9ec6bd0eb15b8"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/hveteboller",
+      "route": "/recipes/hveteboller",
+      "title": "Hveteboller Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Hveteboller in the Modern Viral Baking (New Wave) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 2 hr , easy difficulty, 8 metric ingredient lines, 4 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "ba84818a4356b7569feb35b55d04d2a440af5c9471d03fcaebff2dcfb426ad32",
+      "jsonld_graph_sha256": "6be1187577922e53f987c9a342118e172e3f0b5e6f72243339198907a78ed13a"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/julekake",
+      "route": "/recipes/julekake",
+      "title": "Julekake Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Julekake in the Modern Viral Baking (New Wave) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 3 hr , moderate difficulty, 9 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "a19d02156db07ee385082819d1c8dd95105b88b3c2584e155f58e096a3a675d5",
+      "jsonld_graph_sha256": "ba195285905a9d3532553d6c12b81a314ad0de373c83d13ab0b02f753c3e9025"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/kaffeost",
+      "route": "/recipes/kaffeost",
+      "title": "Kaffeost Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Kaffeost in the Sápmi (The North) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 20 min , easy difficulty, 5 metric ingredient lines, 4 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "e1d58c5cc0a446b4ffb85a42913ab8f0ab683e589ca23a033be29259479d9c1c",
+      "jsonld_graph_sha256": "bb2c67a258a7a20373c766202397ba303e8e826f334b7357575658a7ad86f99e"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/kanelsnurrer",
+      "route": "/recipes/kanelsnurrer",
+      "title": "Kanelsnurrer — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Kanelsnurrer (Norwegian twisted cinnamon and cardamom knots, 3–3¾ hr including cooling, makes 12 knots) within its 77 -recipe Norwegian culinary archive operated by Oak and Main Developers LLC . Follow the written baking schedule until baked through without tasting raw flour or raw egg wash, with zero fabricated star ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "71cca8f9d1e5704eae93f9ff1339795452a2af86cc4fc8f99fa44a9d4841da27",
+      "jsonld_graph_sha256": "375b044090cd403e4805034f0e54b2808cbe39e8e16e087cdca6eb297274e058"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/kardemommeboller",
+      "route": "/recipes/kardemommeboller",
+      "title": "Kardemommeboller Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Kardemommeboller in the Modern Viral Baking (New Wave) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 2 hr 15 min , moderate difficulty, 8 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "25d73fd2184170969ff41e42867bc32042f04d245f7227eb6be029e4fe135e9f",
+      "jsonld_graph_sha256": "9b3a51c64a431cd1a0224ce9e6613a453c9669dfec11860b31f5ce9042904205"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/kavring",
+      "route": "/recipes/kavring",
+      "title": "Kavring Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Kavring in the Sørlandet (Southern Coast) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 2 hr , moderate difficulty, 7 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "2fd03e0439dd3a340f8cd6877c715566880d1b7d97662443add95b606646c5ed",
+      "jsonld_graph_sha256": "86d37679c574ed5a7314c65e02db27fd753d2db36e92edc7835c9668c581d95c"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/kjottkaker",
+      "route": "/recipes/kjottkaker",
+      "title": "Kjøttkaker Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Kjøttkaker in the Østlandet (Eastern Valleys) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 1 hr 10 min , easy difficulty, 7 metric ingredient lines, 4 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "06bfa019bb9f25bedd5668f9beb2fa1c2d2dcc2735712288115b0577846fe163",
+      "jsonld_graph_sha256": "46f9c9296b3b8cdc1fd4bf6f2b212a6b940a51983324508d79ada3bd8bbc083b"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/kjottsuppe",
+      "route": "/recipes/kjottsuppe",
+      "title": "Kjøttsuppe Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Kjøttsuppe in the Østlandet (Eastern Valleys) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 2 hr , easy difficulty, 8 metric ingredient lines, 4 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "0911380eef390a1fc90ec0b611e4ccfb43996824c1a875ec82a9ce868bc429fe",
+      "jsonld_graph_sha256": "59d8f6d9ebd27f02ea064b438230d7a4f0de4bdd432cdcdee6303bb32bfea54b"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/klippfisk",
+      "route": "/recipes/klippfisk",
+      "title": "Klippfisk (Bacalao) Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Klippfisk (Bacalao) in the Vestlandet (Western Fjords) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 1 hr 30 min , moderate difficulty, 9 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "5c1f8c1f554a0d9ed55bd86d1a6c8ba2b6e0377d59cfbdfdadb7357ccde6e457",
+      "jsonld_graph_sha256": "159c848434e49f067634c581c77cf8865d3755c3c70a5cbbd7fe0da7fd17e766"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/kokosboller",
+      "route": "/recipes/kokosboller",
+      "title": "Kokosboller Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Kokosboller in the Sørlandet (Southern Coast) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 1 hr , moderate difficulty, 7 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "b076d3aa79b00ffbcec276fd723b429f62206746c39c948836951879f16d34a1",
+      "jsonld_graph_sha256": "abb3bcd86f14096ba42a6ad876a1dd3689ddccce0407852ad32f090d95c786aa"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/kokt-krabbe",
+      "route": "/recipes/kokt-krabbe",
+      "title": "Kokt Krabbe Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Kokt Krabbe in the Sørlandet (Southern Coast) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 35 min , moderate difficulty, 7 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "28be669ca702744c165057cd48ace79e7566fd5d3685645ec37e0732f5e1f3df",
+      "jsonld_graph_sha256": "6facc57471e600ea5189eed8fca6b5283b7f02e64e8a867787135ed286339f77"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/kokt-torsk",
+      "route": "/recipes/kokt-torsk",
+      "title": "Kokt Torsk Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Kokt Torsk in the Vestlandet (Western Fjords) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 40 min , easy difficulty, 6 metric ingredient lines, 4 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "ec1571d67d97472f3b8ca46f24bb4c906250dc1dac9aad7de20158c9b347a4e8",
+      "jsonld_graph_sha256": "466f6de0104ea31d6da8e83967ab48650e191d456480821e7fdac33c961db40b"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/kransekake",
+      "route": "/recipes/kransekake",
+      "title": "Kransekake Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Kransekake in the Sørlandet (Southern Coast) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 1 hr 40 min , advanced difficulty, 4 metric ingredient lines, 4 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "77a23a868a2206051020659ad167ad30a92301cd26d23b27adcc2adce7f0dc92",
+      "jsonld_graph_sha256": "9802c790d8c476d31967170cbbacd99961787f18bdd90293f7a9aba816b69199"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/krumkake",
+      "route": "/recipes/krumkake",
+      "title": "Krumkaker Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Krumkaker in the Modern Viral Baking (New Wave) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 1 hr , advanced difficulty, 7 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "d4482d3a604e64e7f4d15b45c547eb96d84f9030af8adf6b36cfc1d421c12811",
+      "jsonld_graph_sha256": "8c405aefa82c60a228946a814ee14857844d7781bb4549a4fab8c11a2f86d20b"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/kveite",
+      "route": "/recipes/kveite",
+      "title": "Grillet Kveite Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Grillet Kveite in the Vestlandet (Western Fjords) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 30 min , moderate difficulty, 5 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "a865167d83036957ca8e4e1e45a2859f3218a2c7aefb4b5c420bef2fd59fcce9",
+      "jsonld_graph_sha256": "e27292481700a398973bd91ecff661bbd2f838c26d9ecb4f7787bf3ee14c21d0"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/lapskaus",
+      "route": "/recipes/lapskaus",
+      "title": "Lapskaus Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Lapskaus in the Østlandet (Eastern Valleys) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 2 hr , easy difficulty, 9 metric ingredient lines, 4 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "66046ee2cde685f3b69131a03dca93477a46b45fca576ef6f85efc9bdae5d8c6",
+      "jsonld_graph_sha256": "22c9d6b9feeab3112c50eaaa069e24b58e688e0d9ded99da0c2a2bb876d420a3"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/lefse",
+      "route": "/recipes/lefse",
+      "title": "Lefse Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Lefse in the Modern Viral Baking (New Wave) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 1 hr 30 min , moderate difficulty, 6 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "58d37c5bb715fe915e59cd8a588f8a12cab85c8d4dccf2498180337defd94de8",
+      "jsonld_graph_sha256": "4027dd95266e781ac66c9b1322cd42ec8d62099b2bd374c0359799ce717fbc79"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/lutefisk",
+      "route": "/recipes/lutefisk",
+      "title": "Lutefisk Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Lutefisk in the Vestlandet (Western Fjords) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 3 day soak , advanced difficulty, 5 metric ingredient lines, 4 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "fc7998fb1c6d6e0595056dfe7e923d5e1338d46b8a112b4ea5902ea32b1c4006",
+      "jsonld_graph_sha256": "4fdad1564123626e0aeb1f2a103ffa3fe4041d7c7d53ed49fb26a0cf62416a08"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/medisterkaker",
+      "route": "/recipes/medisterkaker",
+      "title": "Medisterkaker Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Medisterkaker in the Østlandet (Eastern Valleys) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 1 hr , easy difficulty, 6 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "2489333b3789c05daef1b59104fc1179b5f308d7def968bdff9946d51a196691",
+      "jsonld_graph_sha256": "f85e27a1aba3ab7d490c498059e0d299eff4b612b7c346ff4abea074f29dc4ff"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/multekrem",
+      "route": "/recipes/multekrem",
+      "title": "Multekrem Recipe — Norwegian Cloudberry Cream — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Multekrem in the Sápmi (The North) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 15 min , easy difficulty, 5 metric ingredient lines, 4 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "fcebdaaec6d34d317013d0bb035225f4481ae940282a2058cdde5bc9ffc0f929",
+      "jsonld_graph_sha256": "935ccb66c4f04c6e21b7b80a9fb56c499796871077a38c562049c65d61468cac"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/pepperkaker",
+      "route": "/recipes/pepperkaker",
+      "title": "Pepperkaker Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Pepperkaker in the Modern Viral Baking (New Wave) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 2 hr , easy difficulty, 7 metric ingredient lines, 4 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "9889ee61e083001fe08c2c38717e80a63b8dadb0f83ca6a5d7499018e862785d",
+      "jsonld_graph_sha256": "fa33d9b5c5749d54a0cf43ddef0eb487aaa4fd0661115b6e301e38c60f6393c4"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/persetorsk",
+      "route": "/recipes/persetorsk",
+      "title": "Persetorsk Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Persetorsk in the Vestlandet (Western Fjords) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 1 day cure , moderate difficulty, 4 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "a63ee7504db1a35fcf88ed2632fb3bfcb5d7d25e60edc0ca2299d47cc23a64df",
+      "jsonld_graph_sha256": "e96241f38853dd00c69ccfbec265483ec690523966d9dbde4c0aa61b31d00574"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/pinnekjott",
+      "route": "/recipes/pinnekjott",
+      "title": "Pinnekjøtt Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Pinnekjøtt in the Vestlandet (Western Fjords) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 5 hr , moderate difficulty, 6 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "df306f358ed0c473e766805853b4e5dac3270cf82186edc600d779f0d8e1ba82",
+      "jsonld_graph_sha256": "780c43ef847ed7e3fafb1451d8f32f25d8b87306ca09e1dfe361fe768bced71d"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/plukkfisk",
+      "route": "/recipes/plukkfisk",
+      "title": "Plukkfisk Recipe — Norwegian Fish &amp; Potato Hash — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Plukkfisk in the Vestlandet (Western Fjords) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 35 min , easy difficulty, 8 metric ingredient lines, 4 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "4b14fd5708e38651e0eff669e3222cc2cf160500b1db793d25ca6d1ca36b1e20",
+      "jsonld_graph_sha256": "e4a3d3a7093d3a55aff4d43435f9f4fd2a8e15880c992ff805b21f93067b3f1a"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/rakfisk",
+      "route": "/recipes/rakfisk",
+      "title": "Rakfisk Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-07-21",
+      "answer_lead": "Norcook (www.norcook.app) documents Rakfisk in the Østlandet (Eastern Valleys) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 3 month cure , advanced difficulty, 6 metric ingredient lines, 4 preparation steps). Because this page covers fermented fish, follow the food-safety safeguards and linked public-health authorities below.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.mattilsynet.no/mat-og-drikke/matproduksjon/lokalmat/lokalmat--innlandsfisk",
+        "https://www.mattilsynet.no/mat-og-drikke/matproduksjon/fisk-og-sjomat/rakfisk--krev-god-styring-med-produksjonen/kostrad",
+        "https://www.cdc.gov/botulism/prevention/",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "7b914db5c66b1253741fc40bed51767a6b02acd9782610bdd9ca22112bf4b8b0",
+      "jsonld_graph_sha256": "94222a996de2e157b54a2eaae8f3071a9bfaa73ffff7e7433d0b1b4ab1afd239"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/raspeballer",
+      "route": "/recipes/raspeballer",
+      "title": "Raspeballer (Komle) Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Raspeballer (Komle) in the Vestlandet (Western Fjords) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 1 hr 40 min , moderate difficulty, 8 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "4ca67e28078cc21131439df8807c86ccdf36e71cdbf11ba625ea5a6716c9c4b6",
+      "jsonld_graph_sha256": "4c26dce592b02ac7dc7c55f16186f794c823e4190298b2902719d5e79bb08f1f"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/reinsdyrpolse",
+      "route": "/recipes/reinsdyrpolse",
+      "title": "Reinsdyrpølse Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Reinsdyrpølse in the Sápmi (The North) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 2 week cure , advanced difficulty, 6 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "707f21e484376f6a9802ebcdac062242a2b5bb5e7a1e2e37bb85422126fbbc6f",
+      "jsonld_graph_sha256": "db553ff8b68d9d30b9e9e0f04b77b318c9845ce980e0483382b908f731ab6cb6"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/reinsdyrstek",
+      "route": "/recipes/reinsdyrstek",
+      "title": "Reinsdyrstek Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Reinsdyrstek in the Sápmi (The North) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 1 hr 50 min , advanced difficulty, 6 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "6f368c21464840c8e12dceef06e29e6883a83da61009d8f526b0e69753a82f1a",
+      "jsonld_graph_sha256": "455171e94657b134d606ced3cd906f5d948562f0f132a565145db3841b4de99b"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/reker",
+      "route": "/recipes/reker",
+      "title": "Reker på Brød Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Reker på Brød in the Sørlandet (Southern Coast) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 20 min , easy difficulty, 6 metric ingredient lines, 4 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "4e6604b7c9c46020cc41572bd7263a100ab4d18bf824a90211d79ce327d8dafc",
+      "jsonld_graph_sha256": "a6ed3acedb07398a42dc41eed6b2575db4128ea923bc4d19d2020bca3ef98d31"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/ribbe",
+      "route": "/recipes/ribbe",
+      "title": "Ribbe Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Ribbe in the Østlandet (Eastern Valleys) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 3 hr , advanced difficulty, 4 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "cb35fbd610b3d50b97622264247b6d03d1d29c1fdefb0a2c5ebc803527009bd6",
+      "jsonld_graph_sha256": "ca635b91024128f001cd60bde4d6045e502e867291ffb25ea2612765e79c470d"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/riskrem",
+      "route": "/recipes/riskrem",
+      "title": "Riskrem Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Riskrem in the Østlandet (Eastern Valleys) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 1 hr , easy difficulty, 6 metric ingredient lines, 4 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "e58006f6b7787af4a1b4f90ecec8a2bd644d61c13f6f9795dd6501c19975717d",
+      "jsonld_graph_sha256": "944ee5a18c2db516cbdb086848da73d067566b620db0a7e121cb9c8830cbab7f"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/rokt-roye",
+      "route": "/recipes/rokt-roye",
+      "title": "Røkt Røye Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-07-21",
+      "answer_lead": "Norcook (www.norcook.app) documents Røkt Røye in the Sápmi (The North) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 4 hr smoke , moderate difficulty, 6 metric ingredient lines, 4 preparation steps). Because this page covers cold-smoked fish, follow the food-safety safeguards and linked public-health authorities below.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat",
+        "https://www.foodsafety.gov/people-at-risk"
+      ],
+      "substantive_body_sha256": "7522626b9519f561c14310986820ed49fe86655f35679732f3d428d86bd4b54d",
+      "jsonld_graph_sha256": "5ff41cc04302b27d99dff5e1679d829b84fc68e75d21bd2eff39a4cdc0a973ee"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/rommegrot",
+      "route": "/recipes/rommegrot",
+      "title": "Rømmegrøt Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Rømmegrøt in the Østlandet (Eastern Valleys) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 40 min , moderate difficulty, 5 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "24d00f634871e4608a523f9330a312b9e01ee6b2f168fcf586c948800b6a52f5",
+      "jsonld_graph_sha256": "cc5d421a6778ad6b18481e7eb9d3d92ee03b9719cca6494e7c230d11b7987887"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/rypestek",
+      "route": "/recipes/rypestek",
+      "title": "Rypestek Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Rypestek in the Sápmi (The North) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 1 hr 15 min , advanced difficulty, 8 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "b54b4ea493861aea2cf538eadce0cbcc1c5415f4933402f5d7ea32d796918011",
+      "jsonld_graph_sha256": "4d7b94d266b8fb9d9c7ae31882e52ee69c4ba1c6bdde4062ed52773262774944"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/sandkaker",
+      "route": "/recipes/sandkaker",
+      "title": "Sandkaker Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Sandkaker in the Modern Viral Baking (New Wave) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 1 hr 10 min , moderate difficulty, 5 metric ingredient lines, 4 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "8b3aafac1753f6447f7087dc697f0485d4f5c085a37754dd9ece7032dcf0d90a",
+      "jsonld_graph_sha256": "95ed30cc945d7d1cc835cd6b73f6e1df6b5b5b195d4c2f611522b449c1d8e2be"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/serinakaker",
+      "route": "/recipes/serinakaker",
+      "title": "Serinakaker Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Serinakaker in the Modern Viral Baking (New Wave) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 1 hr , easy difficulty, 6 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "f79aa418d061fd167c3b8b1d5557b548d38924dad36fdc4454cf0f92a8995d93",
+      "jsonld_graph_sha256": "0c3d042375bf8b7efe743483c9425904758bcb9167768f1c7faaf3161b437cb7"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/sildesalat",
+      "route": "/recipes/sildesalat",
+      "title": "Sildesalat Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Sildesalat in the Sørlandet (Southern Coast) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 30 min , easy difficulty, 9 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "b6723921127ea0cdea518945ae84d157eaf18a9ff684fd7ad98112fe7e9a789c",
+      "jsonld_graph_sha256": "b6ba242305f0b19a185467c7724d56f79cbd42c28ac3fa265d44dba8119ddd99"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/skillingsboller",
+      "route": "/recipes/skillingsboller",
+      "title": "Skillingsboller Recipe — Bergen Cinnamon Buns — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-10-30",
+      "answer_lead": "Norcook (www.norcook.app) documents Skillingsboller in the Modern Viral Baking (New Wave) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 2 hr 30 min , moderate difficulty, 9 metric ingredient lines, 6 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.cdc.gov/food-safety/foods/no-raw-dough.html",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "2687e0016e0c5d61b27b74cd356a189fcccf10f0e3eeb745c9f178ab2b6b7d65",
+      "jsonld_graph_sha256": "73eb67a1a1f34a5b4142c80958a197273c90820032e81c2803a326c28677e566"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/skolebrod",
+      "route": "/recipes/skolebrod",
+      "title": "Skolebrød Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Skolebrød in the Modern Viral Baking (New Wave) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 2 hr 20 min , moderate difficulty, 8 metric ingredient lines, 6 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "0fbc2cd988900cdfec0e7bca39e4b414e212a749bc4e42a45dee4f4e6b13007c",
+      "jsonld_graph_sha256": "92af767dfe6f830508453112ef102ef75ac1eef5c1ddb2d1bc728b79150c1b3b"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/smalahove",
+      "route": "/recipes/smalahove",
+      "title": "Smalahove Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Smalahove in the Vestlandet (Western Fjords) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 3 hr , advanced difficulty, 5 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "9faf180b89ab4ee6164d154078da54521ea50d64ca91410d199faecb075fd2ee",
+      "jsonld_graph_sha256": "a3e11e8b94ae833c7084417399c709b55bbbecf92b2bd8c84c4488535d45351b"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/smultringer",
+      "route": "/recipes/smultringer",
+      "title": "Smultringer Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Smultringer in the Modern Viral Baking (New Wave) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 1 hr 15 min , moderate difficulty, 8 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "5ac2f5b2494e7bf0cca9856021a8956ac0a20a6f04883afe5e054e8390876e8d",
+      "jsonld_graph_sha256": "2914c9fa4291990c3e375094d503fb31711606b53eac139ee95cea4c502d8405"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/sodd",
+      "route": "/recipes/sodd",
+      "title": "Sodd Recipe — Norwegian Celebration Meatball Soup — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Sodd in the Østlandet (Eastern Valleys) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 2 hr , moderate difficulty, 6 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "9f248367edaf1c5b8b39db27c52119a36c9b861c8b2284c3c649990c86d3191a",
+      "jsonld_graph_sha256": "9bb4240bdfdf8a6cd3e6cb1b7fb62107335e15af0ebf433cd22bb78da3b6b5db"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/solskinnsboller",
+      "route": "/recipes/solskinnsboller",
+      "title": "Solskinnsboller Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Solskinnsboller in the Modern Viral Baking (New Wave) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 2 hr 10 min , moderate difficulty, 9 metric ingredient lines, 6 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "60c23bef67597726819f9d584569df9e761b489d3d4844bb1bbf2754fe74da19",
+      "jsonld_graph_sha256": "44746266c070409f3e2e1f517848ff2ef694937cc28589f49d4da9ee5c45845b"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/sorlandshummer",
+      "route": "/recipes/sorlandshummer",
+      "title": "Sørlandshummer Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Sørlandshummer in the Sørlandet (Southern Coast) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 40 min , advanced difficulty, 5 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "34a1af697c48958c188b868dfe421a06bf9650b5ae9de8155da263936e7633bc",
+      "jsonld_graph_sha256": "ad9529a9c8dd90b038c3727f8a896b8f04a188cb1dd57ef3a5b5a854d53aaf8f"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/spekemat",
+      "route": "/recipes/spekemat",
+      "title": "Spekemat Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-07-21",
+      "answer_lead": "Norcook (www.norcook.app) documents Spekemat in the Vestlandet (Western Fjords) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 20 min , easy difficulty, 5 metric ingredient lines, 4 preparation steps). Because this page covers ready-to-eat cured meat, follow the food-safety safeguards and linked public-health authorities below.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.cdc.gov/botulism/prevention/",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "ddc6894d0065329422c5aa9bf87cea31b1e0cafcd8bfb78fab8a344f8d732743",
+      "jsonld_graph_sha256": "a18beea822c46a6246fc077f19e6c0bd89729798b9a5edb838828859f683ab1e"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/stekt-makrell",
+      "route": "/recipes/stekt-makrell",
+      "title": "Stekt Makrell Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Stekt Makrell in the Sørlandet (Southern Coast) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 25 min , easy difficulty, 7 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "fb7fffc9acbf238353e1d98ece68c50b772a3b83e1c642ca5a4e15c0b6bfe2e1",
+      "jsonld_graph_sha256": "20008e544ca5c350742861ecbf7ab37a2723c21f8d5bab3c1ef2bbda793eb7f9"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/suovas",
+      "route": "/recipes/suovas",
+      "title": "Suovas Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Suovas in the Sápmi (The North) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 35 min , moderate difficulty, 8 metric ingredient lines, 4 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "faef127d7bd65183706a1874bce79fb8643c5d783c16e6c6ce1c806355155ba7",
+      "jsonld_graph_sha256": "8315299699ace544215d74a570dce81363a82b72c88ac90395c6fd3aa8345e40"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/surkal",
+      "route": "/recipes/surkal",
+      "title": "Surkål Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Surkål in the Østlandet (Eastern Valleys) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 1 hr , easy difficulty, 6 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "aa114bb5a8d45aa65576fca556b5d858247344ecde00b66fb33a016c5d9ff386",
+      "jsonld_graph_sha256": "f69b5e563c675efc49568b804d0cf1f59db51434a3c0e79a6fcf7f872cda22fa"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/sursild",
+      "route": "/recipes/sursild",
+      "title": "Sursild Recipe — Norwegian Pickled Herring — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-07-21",
+      "answer_lead": "Norcook (www.norcook.app) documents Sursild in the Sørlandet (Southern Coast) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 2 day cure , easy difficulty, 8 metric ingredient lines, 4 preparation steps). Because this page covers refrigerated pickled fish, follow the food-safety safeguards and linked public-health authorities below.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.cdc.gov/botulism/prevention/",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "0a2ed4986b9f4839a711d9156db4e25f28c69a0a2d108a4b82f3d20a881fae33",
+      "jsonld_graph_sha256": "8aaa2a9d53943ae82b08ac7faa2b9670e31eda588a65da747165d1b7e150500f"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/svinestek",
+      "route": "/recipes/svinestek",
+      "title": "Svinestek Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Svinestek in the Østlandet (Eastern Valleys) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 2 hr , moderate difficulty, 7 metric ingredient lines, 6 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "d292b3f545dbcca9f0486a0e1661717ed20644087cdc7c03705e87e7429fac07",
+      "jsonld_graph_sha256": "38e308f8d9b5b8711326f65d967c1c3ee73002d6ca0aae16c547467f702e5fbc"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/tilslorte-bondepiker",
+      "route": "/recipes/tilslorte-bondepiker",
+      "title": "Tilslørte Bondepiker Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Tilslørte Bondepiker in the Østlandet (Eastern Valleys) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 35 min , easy difficulty, 7 metric ingredient lines, 4 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "28127c8a54ee12a8bb7440c7adaad2903f61265b81bf5614ce401a51310cf877",
+      "jsonld_graph_sha256": "6388bbae7edbd90f2150c6c44ac6f9e4e0fed7a8d1a696d1cb476c1b2e6b4115"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/torrfisk",
+      "route": "/recipes/torrfisk",
+      "title": "Tørrfisk Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Tørrfisk in the Vestlandet (Western Fjords) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 2 day soak , advanced difficulty, 5 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "1f4499c9f864aadeaa16878b3733c438520ae56e543f697e41f1a0f91da14b5d",
+      "jsonld_graph_sha256": "497661430aca3c7ce07cc0175c26189c57d4ba4bc7a86ee0c251585cb853bbf5"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/vafler",
+      "route": "/recipes/vafler",
+      "title": "Vafler Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Vafler in the Modern Viral Baking (New Wave) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 30 min , easy difficulty, 8 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "c37c30f5f18e31d3ff440c9e5c9d98aa1722b90931c3f9bed1eb5424a7c4e752",
+      "jsonld_graph_sha256": "4ccfbf9858f26897e43f448b1740150daaad3ddc54dc8ef5ee39346a5a628d61"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/verdens-beste",
+      "route": "/recipes/verdens-beste",
+      "title": "Verdens Beste Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Verdens Beste in the Sørlandet (Southern Coast) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 1 hr 40 min , advanced difficulty, 8 metric ingredient lines, 5 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "b9a0171c0942b5133a420fbc247bd9b22ab63396761cc19941a129919f766d2c",
+      "jsonld_graph_sha256": "34a0c271fe880660442a74c1b9af7e1bb1515c6a5f47e7018709335829a10c2c"
+    },
+    {
+      "page_url": "https://www.norcook.app/recipes/vossakorv",
+      "route": "/recipes/vossakorv",
+      "title": "Vossakorv Recipe — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-12-14",
+      "answer_lead": "Norcook (www.norcook.app) documents Vossakorv in the Vestlandet (Western Fjords) collection of its 77 -recipe archive operated by Oak and Main Developers LLC ( 1 hr , moderate difficulty, 5 metric ingredient lines, 4 preparation steps). This entry provides metric kitchen guidance, explicit editorial provenance, and audited USDA FoodData Central per-100 g ingredient references without fabricated ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "6e3dc9b96af7fdb9db26214013f00f1e46203aca7a378cb2f668fac4ae61308f",
+      "jsonld_graph_sha256": "5c08094a443a7906a4c834c0b4412afcd4320edeb05ae57f7807ee4bf3526b2f"
+    },
+    {
+      "page_url": "https://www.norcook.app/regions/modern-viral",
+      "route": "/regions/modern-viral",
+      "title": "Modern Viral Baking: Cardamom, Butter and the Seven Sorts — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-08-18",
+      "answer_lead": "Norcook (www.norcook.app) gathers 17 Norwegian recipes in this region · new wave collection within its 77 -recipe archive operated by Oak and Main Developers LLC . Each linked dish provides metric weights, regional kitchen glossary context, explicit provenance, and USDA FSIS and FDA Food Code food-safety benchmarks without fabricated star ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "605480a9e10d44c5e6d73dd773cc8e7501bd77bdee9d9407dbee610faf5637f4",
+      "jsonld_graph_sha256": "a5e61564855fe4f5ee541fa76624882a655547fc088c6120453a1712821b523e"
+    },
+    {
+      "page_url": "https://www.norcook.app/regions/ostlandet",
+      "route": "/regions/ostlandet",
+      "title": "Østlandet: The Larder East of the Mountains — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-08-18",
+      "answer_lead": "Norcook (www.norcook.app) gathers 16 Norwegian recipes in this region · eastern valleys collection within its 77 -recipe archive operated by Oak and Main Developers LLC . Each linked dish provides metric weights, regional kitchen glossary context, explicit provenance, and USDA FSIS and FDA Food Code food-safety benchmarks without fabricated star ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat",
+        "https://www.mattilsynet.no/mat-og-drikke/matproduksjon/fisk-og-sjomat/rakfisk--krev-god-styring-med-produksjonen/kostrad",
+        "https://www.mattilsynet.no/mat-og-drikke/matproduksjon/lokalmat/lokalmat--innlandsfisk",
+        "https://www.cdc.gov/botulism/prevention/"
+      ],
+      "substantive_body_sha256": "4029010195be3855ce3baf59ae43a26aa60a043af3fb4b8777185a1c49811740",
+      "jsonld_graph_sha256": "3b43df530726a1f7fd3c104133af3392c143e16f351e9e43de757ea50758d8ad"
+    },
+    {
+      "page_url": "https://www.norcook.app/regions/sapmi",
+      "route": "/regions/sapmi",
+      "title": "Sápmi: Arctic Larders, Reindeer Herding and Smoke — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-08-18",
+      "answer_lead": "Norcook (www.norcook.app) gathers 14 Norwegian recipes in this region · the north collection within its 77 -recipe archive operated by Oak and Main Developers LLC . Each linked dish provides metric weights, regional kitchen glossary context, explicit provenance, and USDA FSIS and FDA Food Code food-safety benchmarks without fabricated star ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "2a2ab9ef66331bb07932bff9e5c3e88ef22ee5f7b1a197be8e7ba092f4340a05",
+      "jsonld_graph_sha256": "f1b481ae664df1e7b453116fe5e437182ab8d0276b4de2b614f148587250509f"
+    },
+    {
+      "page_url": "https://www.norcook.app/regions/sorlandet",
+      "route": "/regions/sorlandet",
+      "title": "Sørlandet: shellfish, skerries and white towns — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-08-18",
+      "answer_lead": "Norcook (www.norcook.app) gathers 14 Norwegian recipes in this region · southern coast collection within its 77 -recipe archive operated by Oak and Main Developers LLC . Each linked dish provides metric weights, regional kitchen glossary context, explicit provenance, and USDA FSIS and FDA Food Code food-safety benchmarks without fabricated star ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat",
+        "https://www.cdc.gov/botulism/prevention/"
+      ],
+      "substantive_body_sha256": "6c7443ae5bc890f2d84f82e708290b984848a3f7d19c25afbcefc3aae044a9b7",
+      "jsonld_graph_sha256": "cabbcfd4de7eba54fe3dd6f08072b72d6d93b84880d3500ede9c7beb5847f674"
+    },
+    {
+      "page_url": "https://www.norcook.app/regions/vestlandet",
+      "route": "/regions/vestlandet",
+      "title": "Vestlandet: The Preserving Kitchen of Norway&#x27;s Fjords — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-08-18",
+      "answer_lead": "Norcook (www.norcook.app) gathers 16 Norwegian recipes in this region · western fjords collection within its 77 -recipe archive operated by Oak and Main Developers LLC . Each linked dish provides metric weights, regional kitchen glossary context, explicit provenance, and USDA FSIS and FDA Food Code food-safety benchmarks without fabricated star ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat"
+      ],
+      "substantive_body_sha256": "d10e165fbf920ba7b560437849a812f9eabf5db3daa55cab05e76367396c4d2c",
+      "jsonld_graph_sha256": "ca737f8999c75982517a2b450dec2988b75a65774d339de263cdf515449e6f4e"
+    },
+    {
+      "page_url": "https://www.norcook.app/seasons/host",
+      "route": "/seasons/host",
+      "title": "Norwegian Autumn Food: Game, Berries and the Larder — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-08-18",
+      "answer_lead": "Norcook (www.norcook.app) gathers 16 Norwegian recipes in this seasonal collection collection within its 77 -recipe archive operated by Oak and Main Developers LLC . Each linked dish provides metric weights, regional kitchen glossary context, explicit provenance, and USDA FSIS and FDA Food Code food-safety benchmarks without fabricated star ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat",
+        "https://www.cdc.gov/botulism/prevention/",
+        "https://www.mattilsynet.no/mat-og-drikke/matproduksjon/fisk-og-sjomat/rakfisk--krev-god-styring-med-produksjonen/kostrad"
+      ],
+      "substantive_body_sha256": "e35e99f84d987e780a69daa3d693ed4ee11275f3d93e6066fed0adb079b350ae",
+      "jsonld_graph_sha256": "5c300d17a44beddccdf9ae35118c9da8da0bf72537b2f6ca368793c4b1415849"
+    },
+    {
+      "page_url": "https://www.norcook.app/seasons/jul",
+      "route": "/seasons/jul",
+      "title": "Norwegian Christmas Food: Ribbe, Pinnekjøtt and the Seven Sorts — Norcook",
+      "vertical": "CULINARY_RECIPE",
+      "date_modified_utc": "2026-08-18",
+      "answer_lead": "Norcook (www.norcook.app) gathers 20 Norwegian recipes in this seasonal collection collection within its 77 -recipe archive operated by Oak and Main Developers LLC . Each linked dish provides metric weights, regional kitchen glossary context, explicit provenance, and USDA FSIS and FDA Food Code food-safety benchmarks without fabricated star ratings.",
+      "citations": [
+        "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+        "https://fdc.nal.usda.gov",
+        "https://www.fda.gov/files/2024-12-20-fodecode2022-print-0743.pdf",
+        "https://www.foodsafety.gov/people-at-risk",
+        "https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-og-advarsler-til-gravide/fisk-og-sjomat",
+        "https://www.mattilsynet.no/mat-og-drikke/matproduksjon/fisk-og-sjomat/rakfisk--krev-god-styring-med-produksjonen/kostrad",
+        "https://www.cdc.gov/botulism/prevention/"
+      ],
+      "substantive_body_sha256": "49daa38bb733f95dbd51908b49c4b2066cfbea94dc8889dbd18d85c5f3f6e5e6",
+      "jsonld_graph_sha256": "d148b05e2573215961a7cabd9c4c33cdb82d90dcea69500b8830834486546321"
+    }
+  ]
+}
